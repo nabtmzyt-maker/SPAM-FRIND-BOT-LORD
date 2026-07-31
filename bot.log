@@ -1,0 +1,1480 @@
+2026-08-01 00:18:41,572 - __main__ - INFO - ✅ تم تحميل 1435 حساب
+2026-08-01 00:18:41,574 - __main__ - INFO - 🚀 تشغيل بوت إرسال طلبات الصداقة المتطور
+2026-08-01 00:18:41,575 - __main__ - INFO - 👑 المطورين: [6129372969, 7859529799]
+2026-08-01 00:18:41,576 - __main__ - INFO - 📋 عدد الحسابات: 1435
+2026-08-01 00:18:41,576 - __main__ - INFO - 📢 يعمل فقط في المجموعة: -1004297548500
+2026-08-01 00:21:39,111 - __main__ - INFO - 🚀 تشغيل بوت إرسال طلبات الصداقة المتطور (خاص فقط + نظام مدفوع)
+2026-08-01 00:21:39,112 - __main__ - INFO - 👑 المطورين: [6129372969, 7859529799]
+2026-08-01 00:21:39,112 - __main__ - INFO - 📋 عدد الحسابات: 1435
+2026-08-01 00:21:39,112 - __main__ - INFO - 👥 عدد المستخدمين المصرح لهم: 0
+2026-08-01 00:25:20,554 - __main__ - INFO - 🚀 تشغيل البوت (خاص فقط)
+2026-08-01 00:25:20,555 - __main__ - INFO - 👑 المطورين: [6129372969, 7859529799]
+2026-08-01 00:25:20,555 - __main__ - INFO - 📋 عدد الحسابات: 1435
+2026-08-01 00:25:20,555 - __main__ - INFO - 👥 المستخدمين المصرح لهم: 0
+2026-08-01 00:27:37,749 - __main__ - INFO - 🚀 تشغيل البوت (خاص فقط)
+2026-08-01 00:27:37,750 - __main__ - INFO - 👑 المطورين: [6129372969, 7859529799]
+2026-08-01 00:27:37,751 - __main__ - INFO - 📋 عدد الحسابات: 1435
+2026-08-01 00:27:37,751 - __main__ - INFO - 👥 المستخدمين المصرح لهم: 0
+2026-08-01 00:28:46,416 - __main__ - INFO - 🚀 تشغيل البوت (خاص فقط)
+2026-08-01 00:28:46,416 - __main__ - INFO - 👑 المطورين: [6129372969, 7859529799]
+2026-08-01 00:28:46,416 - __main__ - INFO - 📋 عدد الحسابات: 1435
+2026-08-01 00:28:46,417 - __main__ - INFO - 👥 المستخدمين المصرح لهم: 0
+2026-08-01 00:28:50,614 - __main__ - INFO - 🚀 بدء مهمة الإرسال للهدف 12345678
+2026-08-01 00:28:50,620 - __main__ - INFO - بدء العمل على الحساب 5761774285 (1/1435)
+2026-08-01 00:28:50,722 - __main__ - INFO - بدء العمل على الحساب 5761772417 (2/1435)
+2026-08-01 00:28:50,824 - __main__ - INFO - بدء العمل على الحساب 5761801905 (3/1435)
+2026-08-01 00:28:50,926 - __main__ - INFO - بدء العمل على الحساب 5761774832 (4/1435)
+2026-08-01 00:28:51,032 - __main__ - INFO - بدء العمل على الحساب 5761799839 (5/1435)
+2026-08-01 00:28:51,135 - __main__ - INFO - بدء العمل على الحساب 5761801834 (6/1435)
+2026-08-01 00:28:51,242 - __main__ - INFO - بدء العمل على الحساب 5761799062 (7/1435)
+2026-08-01 00:28:51,348 - __main__ - INFO - بدء العمل على الحساب 5761801065 (8/1435)
+2026-08-01 00:28:51,450 - __main__ - INFO - بدء العمل على الحساب 5761799393 (9/1435)
+2026-08-01 00:28:51,552 - __main__ - INFO - بدء العمل على الحساب 5761801318 (10/1435)
+2026-08-01 00:28:51,655 - __main__ - INFO - بدء العمل على الحساب 5761799280 (11/1435)
+2026-08-01 00:28:51,758 - __main__ - INFO - بدء العمل على الحساب 5761799926 (12/1435)
+2026-08-01 00:28:51,861 - __main__ - INFO - بدء العمل على الحساب 5761802757 (13/1435)
+2026-08-01 00:28:51,963 - __main__ - INFO - بدء العمل على الحساب 5761801557 (14/1435)
+2026-08-01 00:28:52,066 - __main__ - INFO - بدء العمل على الحساب 5761799259 (15/1435)
+2026-08-01 00:28:52,173 - __main__ - INFO - بدء العمل على الحساب 5761799717 (16/1435)
+2026-08-01 00:28:52,195 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:52,275 - __main__ - INFO - بدء العمل على الحساب 5761799984 (17/1435)
+2026-08-01 00:28:52,296 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:52,372 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:52,382 - __main__ - INFO - بدء العمل على الحساب 5761802799 (18/1435)
+2026-08-01 00:28:52,384 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:52,482 - __main__ - INFO - بدء العمل على الحساب 5761799470 (19/1435)
+2026-08-01 00:28:52,519 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:52,590 - __main__ - INFO - بدء العمل على الحساب 5761801514 (20/1435)
+2026-08-01 00:28:52,687 - __main__ - INFO - بدء العمل على الحساب 5761800493 (21/1435)
+2026-08-01 00:28:52,708 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:52,787 - __main__ - INFO - بدء العمل على الحساب 5761801756 (22/1435)
+2026-08-01 00:28:52,796 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:52,889 - __main__ - INFO - بدء العمل على الحساب 5761803139 (23/1435)
+2026-08-01 00:28:52,991 - __main__ - INFO - بدء العمل على الحساب 5761800739 (24/1435)
+2026-08-01 00:28:53,046 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,056 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,092 - __main__ - INFO - بدء العمل على الحساب 5761799074 (25/1435)
+2026-08-01 00:28:53,161 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,162 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,192 - __main__ - INFO - بدء العمل على الحساب 5761802335 (26/1435)
+2026-08-01 00:28:53,215 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,293 - __main__ - INFO - بدء العمل على الحساب 5761803027 (27/1435)
+2026-08-01 00:28:53,325 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,393 - __main__ - INFO - بدء العمل على الحساب 5761800168 (28/1435)
+2026-08-01 00:28:53,425 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,493 - __main__ - INFO - بدء العمل على الحساب 5761799579 (29/1435)
+2026-08-01 00:28:53,565 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,595 - __main__ - INFO - بدء العمل على الحساب 5761801014 (30/1435)
+2026-08-01 00:28:53,612 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,695 - __main__ - INFO - بدء العمل على الحساب 5761801496 (31/1435)
+2026-08-01 00:28:53,796 - __main__ - INFO - بدء العمل على الحساب 5761799186 (32/1435)
+2026-08-01 00:28:53,801 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:53,896 - __main__ - INFO - بدء العمل على الحساب 5761799803 (33/1435)
+2026-08-01 00:28:53,996 - __main__ - INFO - بدء العمل على الحساب 5761800112 (34/1435)
+2026-08-01 00:28:54,050 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,096 - __main__ - INFO - بدء العمل على الحساب 5761803065 (35/1435)
+2026-08-01 00:28:54,198 - __main__ - INFO - بدء العمل على الحساب 5761802587 (36/1435)
+2026-08-01 00:28:54,235 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,242 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,302 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,302 - __main__ - INFO - بدء العمل على الحساب 5761800495 (37/1435)
+2026-08-01 00:28:54,401 - __main__ - INFO - بدء العمل على الحساب 5761799496 (38/1435)
+2026-08-01 00:28:54,418 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,501 - __main__ - INFO - بدء العمل على الحساب 5761800563 (39/1435)
+2026-08-01 00:28:54,533 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,561 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,602 - __main__ - INFO - بدء العمل على الحساب 5857260301 (40/1435)
+2026-08-01 00:28:54,660 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,702 - __main__ - INFO - بدء العمل على الحساب 5857260322 (41/1435)
+2026-08-01 00:28:54,726 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,734 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,802 - __main__ - INFO - بدء العمل على الحساب 5857261086 (42/1435)
+2026-08-01 00:28:54,898 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,900 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:54,908 - __main__ - INFO - بدء العمل على الحساب 5857261176 (43/1435)
+2026-08-01 00:28:55,008 - __main__ - INFO - بدء العمل على الحساب 5857261114 (44/1435)
+2026-08-01 00:28:55,108 - __main__ - INFO - بدء العمل على الحساب 5857260459 (45/1435)
+2026-08-01 00:28:55,130 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,167 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,209 - __main__ - INFO - بدء العمل على الحساب 5857260551 (46/1435)
+2026-08-01 00:28:55,309 - __main__ - INFO - بدء العمل على الحساب 5857260757 (47/1435)
+2026-08-01 00:28:55,357 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,410 - __main__ - INFO - بدء العمل على الحساب 5857260136 (48/1435)
+2026-08-01 00:28:55,510 - __main__ - INFO - بدء العمل على الحساب 5857260581 (49/1435)
+2026-08-01 00:28:55,602 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,611 - __main__ - INFO - بدء العمل على الحساب 5857260287 (50/1435)
+2026-08-01 00:28:55,666 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,679 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,711 - __main__ - INFO - بدء العمل على الحساب 5857280620 (51/1435)
+2026-08-01 00:28:55,811 - __main__ - INFO - بدء العمل على الحساب 5857281422 (52/1435)
+2026-08-01 00:28:55,851 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,864 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:55,912 - __main__ - INFO - بدء العمل على الحساب 5857261097 (53/1435)
+2026-08-01 00:28:55,964 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,012 - __main__ - INFO - بدء العمل على الحساب 5857261248 (54/1435)
+2026-08-01 00:28:56,088 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,110 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,121 - __main__ - INFO - بدء العمل على الحساب 5857279293 (55/1435)
+2026-08-01 00:28:56,221 - __main__ - INFO - بدء العمل على الحساب 5857261187 (56/1435)
+2026-08-01 00:28:56,234 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,270 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,322 - __main__ - INFO - بدء العمل على الحساب 5857260814 (57/1435)
+2026-08-01 00:28:56,368 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,416 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,423 - __main__ - INFO - بدء العمل على الحساب 5857260995 (58/1435)
+2026-08-01 00:28:56,523 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,529 - __main__ - INFO - بدء العمل على الحساب 5857260124 (59/1435)
+2026-08-01 00:28:56,629 - __main__ - INFO - بدء العمل على الحساب 5857261223 (60/1435)
+2026-08-01 00:28:56,639 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,731 - __main__ - INFO - بدء العمل على الحساب 5857281591 (61/1435)
+2026-08-01 00:28:56,755 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,831 - __main__ - INFO - بدء العمل على الحساب 5857280982 (62/1435)
+2026-08-01 00:28:56,903 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,904 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:56,932 - __main__ - INFO - بدء العمل على الحساب 5857277949 (63/1435)
+2026-08-01 00:28:56,938 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,015 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,033 - __main__ - INFO - بدء العمل على الحساب 5857260589 (64/1435)
+2026-08-01 00:28:57,133 - __main__ - INFO - بدء العمل على الحساب 5857260392 (65/1435)
+2026-08-01 00:28:57,234 - __main__ - INFO - بدء العمل على الحساب 5857278970 (66/1435)
+2026-08-01 00:28:57,334 - __main__ - INFO - بدء العمل على الحساب 5857260221 (67/1435)
+2026-08-01 00:28:57,386 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,435 - __main__ - INFO - بدء العمل على الحساب 5857260563 (68/1435)
+2026-08-01 00:28:57,474 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,508 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,535 - __main__ - INFO - بدء العمل على الحساب 5857260593 (69/1435)
+2026-08-01 00:28:57,586 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,636 - __main__ - INFO - بدء العمل على الحساب 5857280672 (70/1435)
+2026-08-01 00:28:57,736 - __main__ - INFO - بدء العمل على الحساب 5857260705 (71/1435)
+2026-08-01 00:28:57,831 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,831 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,842 - __main__ - INFO - بدء العمل على الحساب 5857278963 (72/1435)
+2026-08-01 00:28:57,933 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:57,942 - __main__ - INFO - بدء العمل على الحساب 5857260659 (73/1435)
+2026-08-01 00:28:58,026 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,042 - __main__ - INFO - بدء العمل على الحساب 5857260656 (74/1435)
+2026-08-01 00:28:58,143 - __main__ - INFO - بدء العمل على الحساب 5857260590 (75/1435)
+2026-08-01 00:28:58,162 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,244 - __main__ - INFO - بدء العمل على الحساب 5857260950 (76/1435)
+2026-08-01 00:28:58,356 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,497 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,499 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,524 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,849 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,863 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,944 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:58,956 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:59,184 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:59,200 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:59,335 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:59,526 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:59,793 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:28:59,794 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:05,525 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d16c10>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:07,759 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d17890>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:21,185 - __main__ - INFO - 🚀 بدء مهمة الإرسال للهدف 1733452850
+2026-08-01 00:29:21,187 - __main__ - INFO - بدء العمل على الحساب 5761774285 (1/1435)
+2026-08-01 00:29:21,291 - __main__ - INFO - بدء العمل على الحساب 5761772417 (2/1435)
+2026-08-01 00:29:21,396 - __main__ - INFO - بدء العمل على الحساب 5761801905 (3/1435)
+2026-08-01 00:29:21,500 - __main__ - INFO - بدء العمل على الحساب 5761774832 (4/1435)
+2026-08-01 00:29:21,606 - __main__ - INFO - بدء العمل على الحساب 5761799839 (5/1435)
+2026-08-01 00:29:21,708 - __main__ - INFO - بدء العمل على الحساب 5761801834 (6/1435)
+2026-08-01 00:29:21,811 - __main__ - INFO - بدء العمل على الحساب 5761799062 (7/1435)
+2026-08-01 00:29:21,914 - __main__ - INFO - بدء العمل على الحساب 5761801065 (8/1435)
+2026-08-01 00:29:22,017 - __main__ - INFO - بدء العمل على الحساب 5761799393 (9/1435)
+2026-08-01 00:29:22,119 - __main__ - INFO - بدء العمل على الحساب 5761801318 (10/1435)
+2026-08-01 00:29:22,222 - __main__ - INFO - بدء العمل على الحساب 5761799280 (11/1435)
+2026-08-01 00:29:22,325 - __main__ - INFO - بدء العمل على الحساب 5761799926 (12/1435)
+2026-08-01 00:29:22,431 - __main__ - INFO - بدء العمل على الحساب 5761802757 (13/1435)
+2026-08-01 00:29:22,537 - __main__ - INFO - بدء العمل على الحساب 5761801557 (14/1435)
+2026-08-01 00:29:22,641 - __main__ - INFO - بدء العمل على الحساب 5761799259 (15/1435)
+2026-08-01 00:29:22,745 - __main__ - INFO - بدء العمل على الحساب 5761799717 (16/1435)
+2026-08-01 00:29:22,850 - __main__ - INFO - بدء العمل على الحساب 5761799984 (17/1435)
+2026-08-01 00:29:22,953 - __main__ - INFO - بدء العمل على الحساب 5761802799 (18/1435)
+2026-08-01 00:29:23,060 - __main__ - INFO - بدء العمل على الحساب 5761799470 (19/1435)
+2026-08-01 00:29:23,162 - __main__ - INFO - بدء العمل على الحساب 5761801514 (20/1435)
+2026-08-01 00:29:31,718 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:31,719 - __main__ - INFO - بدء العمل على الحساب 5761800493 (21/1435)
+2026-08-01 00:29:31,824 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:31,825 - __main__ - INFO - بدء العمل على الحساب 5761801756 (22/1435)
+2026-08-01 00:29:32,019 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,019 - __main__ - INFO - بدء العمل على الحساب 5761803139 (23/1435)
+2026-08-01 00:29:32,139 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d16ad0>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:32,139 - __main__ - INFO - بدء العمل على الحساب 5761800739 (24/1435)
+2026-08-01 00:29:32,160 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,162 - __main__ - INFO - بدء العمل على الحساب 5761799074 (25/1435)
+2026-08-01 00:29:32,251 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,252 - __main__ - INFO - بدء العمل على الحساب 5761802335 (26/1435)
+2026-08-01 00:29:32,272 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,273 - __main__ - INFO - بدء العمل على الحساب 5761803027 (27/1435)
+2026-08-01 00:29:32,367 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,368 - __main__ - INFO - بدء العمل على الحساب 5761800168 (28/1435)
+2026-08-01 00:29:32,482 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,483 - __main__ - INFO - بدء العمل على الحساب 5761799579 (29/1435)
+2026-08-01 00:29:32,688 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,689 - __main__ - INFO - بدء العمل على الحساب 5761801014 (30/1435)
+2026-08-01 00:29:32,943 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:32,944 - __main__ - INFO - بدء العمل على الحساب 5761801496 (31/1435)
+2026-08-01 00:29:33,179 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:33,180 - __main__ - INFO - بدء العمل على الحساب 5761799186 (32/1435)
+2026-08-01 00:29:33,381 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:33,381 - __main__ - INFO - بدء العمل على الحساب 5761799803 (33/1435)
+2026-08-01 00:29:33,699 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='loginbp.ggpolarbear.com', port=443): Max retries exceeded with url: /MajorLogin (Caused by NameResolutionError("HTTPSConnection(host='loginbp.ggpolarbear.com', port=443): Failed to resolve 'loginbp.ggpolarbear.com' ([Errno 7] No address associated with hostname)"))
+2026-08-01 00:29:33,700 - __main__ - INFO - بدء العمل على الحساب 5761800112 (34/1435)
+2026-08-01 00:29:34,083 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:34,084 - __main__ - INFO - بدء العمل على الحساب 5761803065 (35/1435)
+2026-08-01 00:29:34,594 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:34,595 - __main__ - INFO - بدء العمل على الحساب 5761802587 (36/1435)
+2026-08-01 00:29:34,675 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:34,676 - __main__ - INFO - بدء العمل على الحساب 5761800495 (37/1435)
+2026-08-01 00:29:36,585 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:36,586 - __main__ - INFO - بدء العمل على الحساب 5761799496 (38/1435)
+2026-08-01 00:29:36,592 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:36,593 - __main__ - INFO - بدء العمل على الحساب 5761800563 (39/1435)
+2026-08-01 00:29:36,596 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:36,603 - __main__ - INFO - بدء العمل على الحساب 5857260301 (40/1435)
+2026-08-01 00:29:37,509 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:37,516 - __main__ - INFO - بدء العمل على الحساب 5857260322 (41/1435)
+2026-08-01 00:29:37,527 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:37,535 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:37,536 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:37,548 - __main__ - INFO - بدء العمل على الحساب 5857261086 (42/1435)
+2026-08-01 00:29:37,554 - __main__ - INFO - بدء العمل على الحساب 5857261176 (43/1435)
+2026-08-01 00:29:37,560 - __main__ - INFO - بدء العمل على الحساب 5857261114 (44/1435)
+2026-08-01 00:29:38,927 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:38,933 - __main__ - INFO - بدء العمل على الحساب 5857260459 (45/1435)
+2026-08-01 00:29:39,257 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:39,262 - __main__ - INFO - بدء العمل على الحساب 5857260551 (46/1435)
+2026-08-01 00:29:39,380 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:39,385 - __main__ - INFO - بدء العمل على الحساب 5857260757 (47/1435)
+2026-08-01 00:29:39,549 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:39,557 - __main__ - INFO - بدء العمل على الحساب 5857260136 (48/1435)
+2026-08-01 00:29:39,629 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:39,636 - __main__ - INFO - بدء العمل على الحساب 5857260581 (49/1435)
+2026-08-01 00:29:39,761 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:39,766 - __main__ - INFO - بدء العمل على الحساب 5857260287 (50/1435)
+2026-08-01 00:29:40,052 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,057 - __main__ - INFO - بدء العمل على الحساب 5857280620 (51/1435)
+2026-08-01 00:29:40,254 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,263 - __main__ - INFO - بدء العمل على الحساب 5857281422 (52/1435)
+2026-08-01 00:29:40,292 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,297 - __main__ - INFO - بدء العمل على الحساب 5857261097 (53/1435)
+2026-08-01 00:29:40,313 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,314 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,327 - __main__ - INFO - بدء العمل على الحساب 5857279293 (55/1435)
+2026-08-01 00:29:40,329 - __main__ - INFO - بدء العمل على الحساب 5857261248 (54/1435)
+2026-08-01 00:29:40,354 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,363 - __main__ - INFO - بدء العمل على الحساب 5857261187 (56/1435)
+2026-08-01 00:29:40,477 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,484 - __main__ - INFO - بدء العمل على الحساب 5857260814 (57/1435)
+2026-08-01 00:29:40,529 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,537 - __main__ - INFO - بدء العمل على الحساب 5857260995 (58/1435)
+2026-08-01 00:29:40,541 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,555 - __main__ - INFO - بدء العمل على الحساب 5857260124 (59/1435)
+2026-08-01 00:29:40,562 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,576 - __main__ - INFO - بدء العمل على الحساب 5857261223 (60/1435)
+2026-08-01 00:29:40,792 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:40,800 - __main__ - INFO - بدء العمل على الحساب 5857281591 (61/1435)
+2026-08-01 00:29:41,126 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:41,134 - __main__ - INFO - بدء العمل على الحساب 5857280982 (62/1435)
+2026-08-01 00:29:41,138 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:41,149 - __main__ - INFO - بدء العمل على الحساب 5857277949 (63/1435)
+2026-08-01 00:29:41,418 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:41,424 - __main__ - INFO - بدء العمل على الحساب 5857260589 (64/1435)
+2026-08-01 00:29:41,792 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:41,801 - __main__ - INFO - بدء العمل على الحساب 5857260392 (65/1435)
+2026-08-01 00:29:41,821 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:41,828 - __main__ - INFO - بدء العمل على الحساب 5857278970 (66/1435)
+2026-08-01 00:29:41,877 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:41,885 - __main__ - INFO - بدء العمل على الحساب 5857260221 (67/1435)
+2026-08-01 00:29:41,892 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:41,943 - __main__ - INFO - بدء العمل على الحساب 5857260563 (68/1435)
+2026-08-01 00:29:42,056 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:42,062 - __main__ - INFO - بدء العمل على الحساب 5857260593 (69/1435)
+2026-08-01 00:29:42,150 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:42,153 - __main__ - INFO - بدء العمل على الحساب 5857280672 (70/1435)
+2026-08-01 00:29:42,169 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:42,181 - __main__ - INFO - بدء العمل على الحساب 5857260705 (71/1435)
+2026-08-01 00:29:42,253 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:42,257 - __main__ - INFO - بدء العمل على الحساب 5857278963 (72/1435)
+2026-08-01 00:29:42,790 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:29:42,791 - __main__ - INFO - بدء العمل على الحساب 5857260659 (73/1435)
+2026-08-01 00:29:43,293 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,301 - __main__ - INFO - بدء العمل على الحساب 5857260656 (74/1435)
+2026-08-01 00:29:43,328 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,330 - __main__ - INFO - بدء العمل على الحساب 5857260590 (75/1435)
+2026-08-01 00:29:43,397 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,403 - __main__ - INFO - بدء العمل على الحساب 5857260950 (76/1435)
+2026-08-01 00:29:43,405 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d16990>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:43,408 - __main__ - INFO - بدء العمل على الحساب 5857260923 (77/1435)
+2026-08-01 00:29:43,444 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,448 - __main__ - INFO - بدء العمل على الحساب 5857279085 (78/1435)
+2026-08-01 00:29:43,755 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,758 - __main__ - INFO - بدء العمل على الحساب 5857278715 (79/1435)
+2026-08-01 00:29:43,809 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,818 - __main__ - INFO - بدء العمل على الحساب 5857280281 (80/1435)
+2026-08-01 00:29:43,819 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,826 - __main__ - INFO - بدء العمل على الحساب 5857282500 (81/1435)
+2026-08-01 00:29:43,845 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:43,848 - __main__ - INFO - بدء العمل على الحساب 5857261100 (82/1435)
+2026-08-01 00:29:44,005 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:44,011 - __main__ - INFO - بدء العمل على الحساب 5857280415 (83/1435)
+2026-08-01 00:29:44,102 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d16350>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:44,103 - __main__ - INFO - بدء العمل على الحساب 5857280859 (84/1435)
+2026-08-01 00:29:44,338 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:44,344 - __main__ - INFO - بدء العمل على الحساب 5857282061 (85/1435)
+2026-08-01 00:29:44,736 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:44,742 - __main__ - INFO - بدء العمل على الحساب 5857279997 (86/1435)
+2026-08-01 00:29:44,822 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:44,831 - __main__ - INFO - بدء العمل على الحساب 5857278705 (87/1435)
+2026-08-01 00:29:44,844 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:44,855 - __main__ - INFO - بدء العمل على الحساب 5857280562 (88/1435)
+2026-08-01 00:29:45,070 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,079 - __main__ - INFO - بدء العمل على الحساب 5857260193 (89/1435)
+2026-08-01 00:29:45,141 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,147 - __main__ - INFO - بدء العمل على الحساب 5857261006 (90/1435)
+2026-08-01 00:29:45,158 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,163 - __main__ - INFO - بدء العمل على الحساب 5857280471 (91/1435)
+2026-08-01 00:29:45,197 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,198 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,212 - __main__ - INFO - بدء العمل على الحساب 5857282208 (92/1435)
+2026-08-01 00:29:45,213 - __main__ - INFO - بدء العمل على الحساب 5857260346 (93/1435)
+2026-08-01 00:29:45,256 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,264 - __main__ - INFO - بدء العمل على الحساب 5857282509 (94/1435)
+2026-08-01 00:29:45,313 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,323 - __main__ - INFO - بدء العمل على الحساب 5857280899 (95/1435)
+2026-08-01 00:29:45,466 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,470 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,477 - __main__ - INFO - بدء العمل على الحساب 5857280857 (96/1435)
+2026-08-01 00:29:45,482 - __main__ - INFO - بدء العمل على الحساب 5857260890 (97/1435)
+2026-08-01 00:29:45,689 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,696 - __main__ - INFO - بدء العمل على الحساب 5857279983 (98/1435)
+2026-08-01 00:29:45,799 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:45,806 - __main__ - INFO - بدء العمل على الحساب 5857282763 (99/1435)
+2026-08-01 00:29:46,217 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,223 - __main__ - INFO - بدء العمل على الحساب 5857280571 (100/1435)
+2026-08-01 00:29:46,430 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,435 - __main__ - INFO - بدء العمل على الحساب 5857279204 (101/1435)
+2026-08-01 00:29:46,578 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,585 - __main__ - INFO - بدء العمل على الحساب 5857278699 (102/1435)
+2026-08-01 00:29:46,631 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d347d0>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:46,632 - __main__ - INFO - بدء العمل على الحساب 5857280829 (103/1435)
+2026-08-01 00:29:46,775 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,781 - __main__ - INFO - بدء العمل على الحساب 5857279167 (104/1435)
+2026-08-01 00:29:46,816 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,822 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,828 - __main__ - INFO - بدء العمل على الحساب 5857260924 (105/1435)
+2026-08-01 00:29:46,822 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,834 - __main__ - INFO - بدء العمل على الحساب 5857282872 (106/1435)
+2026-08-01 00:29:46,843 - __main__ - INFO - بدء العمل على الحساب 5857281043 (107/1435)
+2026-08-01 00:29:46,885 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:46,895 - __main__ - INFO - بدء العمل على الحساب 5857278228 (108/1435)
+2026-08-01 00:29:47,057 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,067 - __main__ - INFO - بدء العمل على الحساب 5857280960 (109/1435)
+2026-08-01 00:29:47,119 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,126 - __main__ - INFO - بدء العمل على الحساب 5857278960 (110/1435)
+2026-08-01 00:29:47,195 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,201 - __main__ - INFO - بدء العمل على الحساب 5857280410 (111/1435)
+2026-08-01 00:29:47,219 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,224 - __main__ - INFO - بدء العمل على الحساب 5857283251 (112/1435)
+2026-08-01 00:29:47,340 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,345 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,357 - __main__ - INFO - بدء العمل على الحساب 5857282066 (113/1435)
+2026-08-01 00:29:47,372 - __main__ - INFO - بدء العمل على الحساب 5857260869 (114/1435)
+2026-08-01 00:29:47,838 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,839 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:47,846 - __main__ - INFO - بدء العمل على الحساب 5857282319 (115/1435)
+2026-08-01 00:29:47,860 - __main__ - INFO - بدء العمل على الحساب 5857280957 (116/1435)
+2026-08-01 00:29:48,309 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:48,311 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:48,317 - __main__ - INFO - بدء العمل على الحساب 5857260891 (117/1435)
+2026-08-01 00:29:48,324 - __main__ - INFO - بدء العمل على الحساب 5857281135 (118/1435)
+2026-08-01 00:29:48,812 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:48,820 - __main__ - INFO - بدء العمل على الحساب 5857278957 (119/1435)
+2026-08-01 00:29:48,926 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:48,933 - __main__ - INFO - بدء العمل على الحساب 5857281430 (120/1435)
+2026-08-01 00:29:48,975 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:48,977 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:48,988 - __main__ - INFO - بدء العمل على الحساب 5857281425 (121/1435)
+2026-08-01 00:29:48,997 - __main__ - INFO - بدء العمل على الحساب 5857282971 (122/1435)
+2026-08-01 00:29:49,134 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,142 - __main__ - INFO - بدء العمل على الحساب 5857281315 (123/1435)
+2026-08-01 00:29:49,194 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,206 - __main__ - INFO - بدء العمل على الحساب 5857283169 (124/1435)
+2026-08-01 00:29:49,275 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,283 - __main__ - INFO - بدء العمل على الحساب 5857282068 (125/1435)
+2026-08-01 00:29:49,380 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,388 - __main__ - INFO - بدء العمل على الحساب 5857280457 (126/1435)
+2026-08-01 00:29:49,436 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,441 - __main__ - INFO - بدء العمل على الحساب 5857281305 (127/1435)
+2026-08-01 00:29:49,455 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,463 - __main__ - INFO - بدء العمل على الحساب 5857279984 (128/1435)
+2026-08-01 00:29:49,470 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,479 - __main__ - INFO - بدء العمل على الحساب 5857282353 (129/1435)
+2026-08-01 00:29:49,580 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d16490>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:49,581 - __main__ - INFO - بدء العمل على الحساب 5857281129 (130/1435)
+2026-08-01 00:29:49,627 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,635 - __main__ - INFO - بدء العمل على الحساب 5857282058 (131/1435)
+2026-08-01 00:29:49,655 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,661 - __main__ - INFO - بدء العمل على الحساب 5857281435 (132/1435)
+2026-08-01 00:29:49,744 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,751 - __main__ - INFO - بدء العمل على الحساب 5857281607 (133/1435)
+2026-08-01 00:29:49,874 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:49,885 - __main__ - INFO - بدء العمل على الحساب 5857282879 (134/1435)
+2026-08-01 00:29:50,255 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:50,261 - __main__ - INFO - بدء العمل على الحساب 5857282720 (135/1435)
+2026-08-01 00:29:50,593 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:50,599 - __main__ - INFO - بدء العمل على الحساب 5857260290 (136/1435)
+2026-08-01 00:29:50,833 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:50,837 - __main__ - INFO - بدء العمل على الحساب 5857280893 (137/1435)
+2026-08-01 00:29:50,889 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:50,894 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:50,902 - __main__ - INFO - بدء العمل على الحساب 5857278710 (138/1435)
+2026-08-01 00:29:50,911 - __main__ - INFO - بدء العمل على الحساب 5857282265 (139/1435)
+2026-08-01 00:29:50,958 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:50,966 - __main__ - INFO - بدء العمل على الحساب 5857281494 (140/1435)
+2026-08-01 00:29:51,004 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,012 - __main__ - INFO - بدء العمل على الحساب 5857281625 (141/1435)
+2026-08-01 00:29:51,058 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,064 - __main__ - INFO - بدء العمل على الحساب 5857281317 (142/1435)
+2026-08-01 00:29:51,372 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,375 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,380 - __main__ - INFO - بدء العمل على الحساب 5857281434 (143/1435)
+2026-08-01 00:29:51,385 - __main__ - INFO - بدء العمل على الحساب 5857282869 (144/1435)
+2026-08-01 00:29:51,400 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,407 - __main__ - INFO - بدء العمل على الحساب 5857281432 (145/1435)
+2026-08-01 00:29:51,451 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d16c10>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:51,452 - __main__ - INFO - بدء العمل على الحساب 5857260549 (146/1435)
+2026-08-01 00:29:51,476 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,487 - __main__ - INFO - بدء العمل على الحساب 5857281466 (147/1435)
+2026-08-01 00:29:51,523 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,532 - __main__ - INFO - بدء العمل على الحساب 5857278717 (148/1435)
+2026-08-01 00:29:51,657 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,658 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,665 - __main__ - INFO - بدء العمل على الحساب 5857282330 (149/1435)
+2026-08-01 00:29:51,675 - __main__ - INFO - بدء العمل على الحساب 5857281038 (150/1435)
+2026-08-01 00:29:51,740 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:51,750 - __main__ - INFO - بدء العمل على الحساب 5857281886 (151/1435)
+2026-08-01 00:29:52,013 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,020 - __main__ - INFO - بدء العمل على الحساب 5857280664 (152/1435)
+2026-08-01 00:29:52,313 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,318 - __main__ - INFO - بدء العمل على الحساب 5857260174 (153/1435)
+2026-08-01 00:29:52,437 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,445 - __main__ - INFO - بدء العمل على الحساب 5857260940 (154/1435)
+2026-08-01 00:29:52,455 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,461 - __main__ - INFO - بدء العمل على الحساب 5857260561 (155/1435)
+2026-08-01 00:29:52,562 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,568 - __main__ - INFO - بدء العمل على الحساب 5857260634 (156/1435)
+2026-08-01 00:29:52,623 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,629 - __main__ - INFO - بدء العمل على الحساب 5857260870 (157/1435)
+2026-08-01 00:29:52,717 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,729 - __main__ - INFO - بدء العمل على الحساب 5857282059 (158/1435)
+2026-08-01 00:29:52,934 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,941 - __main__ - INFO - بدء العمل على الحساب 5857260773 (159/1435)
+2026-08-01 00:29:52,950 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,958 - __main__ - INFO - بدء العمل على الحساب 5857281130 (160/1435)
+2026-08-01 00:29:52,962 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:52,976 - __main__ - INFO - بدء العمل على الحساب 5857282138 (161/1435)
+2026-08-01 00:29:53,028 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,031 - __main__ - INFO - بدء العمل على الحساب 5857281427 (162/1435)
+2026-08-01 00:29:53,253 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,259 - __main__ - INFO - بدء العمل على الحساب 5857281862 (163/1435)
+2026-08-01 00:29:53,265 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,278 - __main__ - INFO - بدء العمل على الحساب 5857260587 (164/1435)
+2026-08-01 00:29:53,332 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,346 - __main__ - INFO - بدء العمل على الحساب 5857281125 (165/1435)
+2026-08-01 00:29:53,357 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,360 - __main__ - INFO - بدء العمل على الحساب 5857280472 (166/1435)
+2026-08-01 00:29:53,522 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,533 - __main__ - INFO - بدء العمل على الحساب 5857260977 (167/1435)
+2026-08-01 00:29:53,742 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,745 - __main__ - INFO - بدء العمل على الحساب 5857280841 (168/1435)
+2026-08-01 00:29:53,801 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,803 - __main__ - INFO - بدء العمل على الحساب 5857282865 (169/1435)
+2026-08-01 00:29:53,818 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,823 - __main__ - INFO - بدء العمل على الحساب 5857281121 (170/1435)
+2026-08-01 00:29:53,898 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:53,900 - __main__ - INFO - بدء العمل على الحساب 5857280871 (171/1435)
+2026-08-01 00:29:54,101 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,107 - __main__ - INFO - بدء العمل على الحساب 5857281230 (172/1435)
+2026-08-01 00:29:54,163 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,170 - __main__ - INFO - بدء العمل على الحساب 5857282644 (173/1435)
+2026-08-01 00:29:54,214 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,220 - __main__ - INFO - بدء العمل على الحساب 5857282769 (174/1435)
+2026-08-01 00:29:54,323 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,332 - __main__ - INFO - بدء العمل على الحساب 5857279985 (175/1435)
+2026-08-01 00:29:54,529 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,535 - __main__ - INFO - بدء العمل على الحساب 5857280835 (176/1435)
+2026-08-01 00:29:54,616 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,623 - __main__ - INFO - بدء العمل على الحساب 5857280911 (177/1435)
+2026-08-01 00:29:54,624 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,638 - __main__ - INFO - بدء العمل على الحساب 5857260264 (178/1435)
+2026-08-01 00:29:54,866 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,871 - __main__ - INFO - بدء العمل على الحساب 5857279744 (179/1435)
+2026-08-01 00:29:54,950 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,951 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:54,956 - __main__ - INFO - بدء العمل على الحساب 5857260318 (180/1435)
+2026-08-01 00:29:54,962 - __main__ - INFO - بدء العمل على الحساب 5857282252 (181/1435)
+2026-08-01 00:29:55,108 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,114 - __main__ - INFO - بدء العمل على الحساب 5857260555 (182/1435)
+2026-08-01 00:29:55,205 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,213 - __main__ - INFO - بدء العمل على الحساب 5857260582 (183/1435)
+2026-08-01 00:29:55,296 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,302 - __main__ - INFO - بدء العمل على الحساب 5857279453 (184/1435)
+2026-08-01 00:29:55,567 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,576 - __main__ - INFO - بدء العمل على الحساب 5857280565 (185/1435)
+2026-08-01 00:29:55,663 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,668 - __main__ - INFO - بدء العمل على الحساب 5857282774 (186/1435)
+2026-08-01 00:29:55,743 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,749 - __main__ - INFO - بدء العمل على الحساب 5857281502 (187/1435)
+2026-08-01 00:29:55,809 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,814 - __main__ - INFO - بدء العمل على الحساب 5857281066 (188/1435)
+2026-08-01 00:29:55,829 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d17390>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:55,830 - __main__ - INFO - بدء العمل على الحساب 5857282086 (189/1435)
+2026-08-01 00:29:55,838 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,845 - __main__ - INFO - بدء العمل على الحساب 5857260769 (190/1435)
+2026-08-01 00:29:55,944 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:55,960 - __main__ - INFO - بدء العمل على الحساب 5857281070 (191/1435)
+2026-08-01 00:29:56,019 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,025 - __main__ - INFO - بدء العمل على الحساب 5857260547 (192/1435)
+2026-08-01 00:29:56,066 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,075 - __main__ - INFO - بدء العمل على الحساب 5857260778 (193/1435)
+2026-08-01 00:29:56,312 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,320 - __main__ - INFO - بدء العمل على الحساب 5857260592 (194/1435)
+2026-08-01 00:29:56,331 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,340 - __main__ - INFO - بدء العمل على الحساب 5857260564 (195/1435)
+2026-08-01 00:29:56,375 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,381 - __main__ - INFO - بدء العمل على الحساب 5857282856 (196/1435)
+2026-08-01 00:29:56,555 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,563 - __main__ - INFO - بدء العمل على الحساب 5857280145 (197/1435)
+2026-08-01 00:29:56,729 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,736 - __main__ - INFO - بدء العمل على الحساب 5857260707 (198/1435)
+2026-08-01 00:29:56,843 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,849 - __main__ - INFO - بدء العمل على الحساب 5857260960 (199/1435)
+2026-08-01 00:29:56,929 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:56,934 - __main__ - INFO - بدء العمل على الحساب 5857260758 (200/1435)
+2026-08-01 00:29:57,011 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,012 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,024 - __main__ - INFO - بدء العمل على الحساب 5857280418 (201/1435)
+2026-08-01 00:29:57,024 - __main__ - INFO - بدء العمل على الحساب 5857260342 (202/1435)
+2026-08-01 00:29:57,310 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,319 - __main__ - INFO - بدء العمل على الحساب 5857281122 (203/1435)
+2026-08-01 00:29:57,350 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,361 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,362 - __main__ - INFO - بدء العمل على الحساب 5857260750 (204/1435)
+2026-08-01 00:29:57,369 - __main__ - INFO - بدء العمل على الحساب 5857280238 (205/1435)
+2026-08-01 00:29:57,531 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,537 - __main__ - INFO - بدء العمل على الحساب 5857260149 (206/1435)
+2026-08-01 00:29:57,625 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,634 - __main__ - INFO - بدء العمل على الحساب 5857281238 (207/1435)
+2026-08-01 00:29:57,708 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,714 - __main__ - INFO - بدء العمل على الحساب 5857279373 (208/1435)
+2026-08-01 00:29:57,804 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,810 - __main__ - INFO - بدء العمل على الحساب 5857282248 (209/1435)
+2026-08-01 00:29:57,995 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:57,997 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:58,002 - __main__ - INFO - بدء العمل على الحساب 5857278770 (210/1435)
+2026-08-01 00:29:58,006 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:58,012 - __main__ - INFO - بدء العمل على الحساب 5857278712 (211/1435)
+2026-08-01 00:29:58,025 - __main__ - INFO - بدء العمل على الحساب 5857280680 (212/1435)
+2026-08-01 00:29:58,317 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:58,323 - __main__ - INFO - بدء العمل على الحساب 5857282871 (213/1435)
+2026-08-01 00:29:58,409 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:58,415 - __main__ - INFO - بدء العمل على الحساب 5857260667 (214/1435)
+2026-08-01 00:29:58,565 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:58,571 - __main__ - INFO - بدء العمل على الحساب 5857282721 (215/1435)
+2026-08-01 00:29:58,750 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:58,756 - __main__ - INFO - بدء العمل على الحساب 5857260678 (216/1435)
+2026-08-01 00:29:58,770 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:58,776 - __main__ - INFO - بدء العمل على الحساب 5857281870 (217/1435)
+2026-08-01 00:29:59,093 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,105 - __main__ - INFO - بدء العمل على الحساب 5857260295 (218/1435)
+2026-08-01 00:29:59,122 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,127 - __main__ - INFO - بدء العمل على الحساب 5857283356 (219/1435)
+2026-08-01 00:29:59,289 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,295 - __main__ - INFO - بدء العمل على الحساب 5857279278 (220/1435)
+2026-08-01 00:29:59,313 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,318 - __main__ - INFO - بدء العمل على الحساب 5857282071 (221/1435)
+2026-08-01 00:29:59,369 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,380 - __main__ - INFO - بدء العمل على الحساب 5857279557 (222/1435)
+2026-08-01 00:29:59,606 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,612 - __main__ - INFO - بدء العمل على الحساب 5857278747 (223/1435)
+2026-08-01 00:29:59,622 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,627 - __main__ - INFO - بدء العمل على الحساب 5857280836 (224/1435)
+2026-08-01 00:29:59,674 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,674 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,681 - __main__ - INFO - بدء العمل على الحساب 5857260348 (225/1435)
+2026-08-01 00:29:59,687 - __main__ - INFO - بدء العمل على الحساب 5857260979 (226/1435)
+2026-08-01 00:29:59,694 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d17d90>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:29:59,694 - __main__ - INFO - بدء العمل على الحساب 5857280839 (227/1435)
+2026-08-01 00:29:59,730 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:29:59,739 - __main__ - INFO - بدء العمل على الحساب 5857282067 (228/1435)
+2026-08-01 00:30:00,044 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:00,049 - __main__ - INFO - بدء العمل على الحساب 5857260553 (229/1435)
+2026-08-01 00:30:01,704 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d165d0>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:01,706 - __main__ - INFO - بدء العمل على الحساب 5857277796 (230/1435)
+2026-08-01 00:30:03,091 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d17890>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:03,102 - __main__ - INFO - بدء العمل على الحساب 5857280968 (231/1435)
+2026-08-01 00:30:04,251 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d17c50>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:04,252 - __main__ - INFO - بدء العمل على الحساب 5857260573 (232/1435)
+2026-08-01 00:30:05,323 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d15bd0>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:05,324 - __main__ - INFO - بدء العمل على الحساب 5857260437 (233/1435)
+2026-08-01 00:30:05,868 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d16350>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:05,869 - __main__ - INFO - بدء العمل على الحساب 5857261000 (234/1435)
+2026-08-01 00:30:25,704 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d179d0>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:25,706 - __main__ - INFO - بدء العمل على الحساب 5857260548 (235/1435)
+2026-08-01 00:30:29,520 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d35590>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:29,521 - __main__ - INFO - بدء العمل على الحساب 5857281604 (236/1435)
+2026-08-01 00:30:31,013 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:31,021 - __main__ - INFO - بدء العمل على الحساب 5857279612 (237/1435)
+2026-08-01 00:30:31,139 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:31,150 - __main__ - INFO - بدء العمل على الحساب 5857281788 (238/1435)
+2026-08-01 00:30:31,294 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:31,302 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:31,303 - __main__ - INFO - بدء العمل على الحساب 5857260556 (239/1435)
+2026-08-01 00:30:31,308 - __main__ - INFO - بدء العمل على الحساب 5857260972 (240/1435)
+2026-08-01 00:30:32,062 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:32,073 - __main__ - INFO - بدء العمل على الحساب 5857261084 (241/1435)
+2026-08-01 00:30:32,075 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:32,088 - __main__ - INFO - بدء العمل على الحساب 5857283417 (242/1435)
+2026-08-01 00:30:32,777 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:32,787 - __main__ - INFO - بدء العمل على الحساب 5857281107 (243/1435)
+2026-08-01 00:30:33,116 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:33,118 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:33,125 - __main__ - INFO - بدء العمل على الحساب 5857260975 (244/1435)
+2026-08-01 00:30:33,133 - __main__ - INFO - بدء العمل على الحساب 5857260627 (245/1435)
+2026-08-01 00:30:34,601 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:34,611 - __main__ - INFO - بدء العمل على الحساب 5857281767 (246/1435)
+2026-08-01 00:30:34,957 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:34,963 - __main__ - INFO - بدء العمل على الحساب 5857280283 (247/1435)
+2026-08-01 00:30:35,975 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:35,984 - __main__ - INFO - بدء العمل على الحساب 5857260562 (248/1435)
+2026-08-01 00:30:36,878 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:36,889 - __main__ - INFO - بدء العمل على الحساب 5857260557 (249/1435)
+2026-08-01 00:30:37,867 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:37,872 - __main__ - INFO - بدء العمل على الحساب 5857260570 (250/1435)
+2026-08-01 00:30:37,942 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:37,950 - __main__ - INFO - بدء العمل على الحساب 5857260433 (251/1435)
+2026-08-01 00:30:38,318 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:38,320 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:38,327 - __main__ - INFO - بدء العمل على الحساب 5857282130 (252/1435)
+2026-08-01 00:30:38,333 - __main__ - INFO - بدء العمل على الحساب 5857280139 (253/1435)
+2026-08-01 00:30:39,277 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:39,284 - __main__ - INFO - بدء العمل على الحساب 5857260443 (254/1435)
+2026-08-01 00:30:40,182 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:40,187 - __main__ - INFO - بدء العمل على الحساب 5857261040 (255/1435)
+2026-08-01 00:30:40,971 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:40,979 - __main__ - INFO - بدء العمل على الحساب 5857261186 (256/1435)
+2026-08-01 00:30:41,002 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:41,006 - __main__ - INFO - بدء العمل على الحساب 5857260429 (257/1435)
+2026-08-01 00:30:41,795 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:41,801 - __main__ - INFO - بدء العمل على الحساب 5857260756 (258/1435)
+2026-08-01 00:30:41,871 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:41,875 - __main__ - INFO - بدء العمل على الحساب 5857298585 (259/1435)
+2026-08-01 00:30:41,940 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:41,947 - __main__ - INFO - بدء العمل على الحساب 5857304201 (260/1435)
+2026-08-01 00:30:42,178 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:42,185 - __main__ - INFO - بدء العمل على الحساب 5857297245 (261/1435)
+2026-08-01 00:30:42,517 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:42,519 - __main__ - INFO - بدء العمل على الحساب 5857302485 (262/1435)
+2026-08-01 00:30:42,760 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:42,764 - __main__ - INFO - بدء العمل على الحساب 5857305976 (263/1435)
+2026-08-01 00:30:42,820 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:42,824 - __main__ - INFO - بدء العمل على الحساب 5857304325 (264/1435)
+2026-08-01 00:30:43,147 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,156 - __main__ - INFO - بدء العمل على الحساب 5857305056 (265/1435)
+2026-08-01 00:30:43,182 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,187 - __main__ - INFO - بدء العمل على الحساب 5857305122 (266/1435)
+2026-08-01 00:30:43,330 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,334 - __main__ - INFO - بدء العمل على الحساب 5857301412 (267/1435)
+2026-08-01 00:30:43,473 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,477 - __main__ - INFO - بدء العمل على الحساب 5857260963 (268/1435)
+2026-08-01 00:30:43,555 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,566 - __main__ - INFO - بدء العمل على الحساب 5857298827 (269/1435)
+2026-08-01 00:30:43,698 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,704 - __main__ - INFO - بدء العمل على الحساب 5857304184 (270/1435)
+2026-08-01 00:30:43,866 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,879 - __main__ - INFO - بدء العمل على الحساب 5857305478 (271/1435)
+2026-08-01 00:30:43,906 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:43,911 - __main__ - INFO - بدء العمل على الحساب 5857298770 (272/1435)
+2026-08-01 00:30:44,228 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,233 - __main__ - INFO - بدء العمل على الحساب 5857306851 (273/1435)
+2026-08-01 00:30:44,331 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,338 - __main__ - INFO - بدء العمل على الحساب 5857298698 (274/1435)
+2026-08-01 00:30:44,440 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,447 - __main__ - INFO - بدء العمل على الحساب 5857297915 (275/1435)
+2026-08-01 00:30:44,501 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,505 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,513 - __main__ - INFO - بدء العمل على الحساب 5857302549 (276/1435)
+2026-08-01 00:30:44,523 - __main__ - INFO - بدء العمل على الحساب 5857305023 (277/1435)
+2026-08-01 00:30:44,834 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,839 - __main__ - INFO - بدء العمل على الحساب 5857304035 (278/1435)
+2026-08-01 00:30:44,976 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,989 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:44,993 - __main__ - INFO - بدء العمل على الحساب 5857306576 (279/1435)
+2026-08-01 00:30:44,998 - __main__ - INFO - بدء العمل على الحساب 5857301770 (280/1435)
+2026-08-01 00:30:45,235 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,248 - __main__ - INFO - بدء العمل على الحساب 5857303822 (281/1435)
+2026-08-01 00:30:45,454 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,461 - __main__ - INFO - بدء العمل على الحساب 5857298548 (282/1435)
+2026-08-01 00:30:45,603 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,609 - __main__ - INFO - بدء العمل على الحساب 5857306134 (283/1435)
+2026-08-01 00:30:45,614 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,624 - __main__ - INFO - بدء العمل على الحساب 5857305186 (284/1435)
+2026-08-01 00:30:45,687 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,694 - __main__ - INFO - بدء العمل على الحساب 5857298740 (285/1435)
+2026-08-01 00:30:45,832 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,840 - __main__ - INFO - بدء العمل على الحساب 5857303687 (286/1435)
+2026-08-01 00:30:45,866 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,872 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,880 - __main__ - INFO - بدء العمل على الحساب 5857298231 (287/1435)
+2026-08-01 00:30:45,895 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,899 - __main__ - INFO - بدء العمل على الحساب 5857303828 (288/1435)
+2026-08-01 00:30:45,912 - __main__ - INFO - بدء العمل على الحساب 5857298910 (289/1435)
+2026-08-01 00:30:45,959 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:45,967 - __main__ - INFO - بدء العمل على الحساب 5857298227 (290/1435)
+2026-08-01 00:30:46,180 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:46,188 - __main__ - INFO - بدء العمل على الحساب 5857305895 (291/1435)
+2026-08-01 00:30:46,203 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:46,210 - __main__ - INFO - بدء العمل على الحساب 5857299011 (292/1435)
+2026-08-01 00:30:46,481 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:46,488 - __main__ - INFO - بدء العمل على الحساب 5857305740 (293/1435)
+2026-08-01 00:30:46,703 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:46,709 - __main__ - INFO - بدء العمل على الحساب 5857298433 (294/1435)
+2026-08-01 00:30:46,724 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:46,731 - __main__ - INFO - بدء العمل على الحساب 5857303638 (295/1435)
+2026-08-01 00:30:47,152 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,168 - __main__ - INFO - بدء العمل على الحساب 5857306250 (296/1435)
+2026-08-01 00:30:47,175 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,181 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,181 - __main__ - INFO - بدء العمل على الحساب 5857302306 (297/1435)
+2026-08-01 00:30:47,188 - __main__ - INFO - بدء العمل على الحساب 5857303959 (298/1435)
+2026-08-01 00:30:47,435 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,443 - __main__ - INFO - بدء العمل على الحساب 5857305593 (299/1435)
+2026-08-01 00:30:47,529 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,531 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,537 - __main__ - INFO - بدء العمل على الحساب 5857304848 (300/1435)
+2026-08-01 00:30:47,542 - __main__ - INFO - بدء العمل على الحساب 5857305324 (301/1435)
+2026-08-01 00:30:47,687 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,693 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,701 - __main__ - INFO - بدء العمل على الحساب 5857305956 (302/1435)
+2026-08-01 00:30:47,707 - __main__ - INFO - بدء العمل على الحساب 5857298550 (303/1435)
+2026-08-01 00:30:47,788 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:47,804 - __main__ - INFO - بدء العمل على الحساب 5857300790 (304/1435)
+2026-08-01 00:30:48,046 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,056 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,059 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,072 - __main__ - INFO - بدء العمل على الحساب 5857302594 (305/1435)
+2026-08-01 00:30:48,088 - __main__ - INFO - بدء العمل على الحساب 5857305323 (307/1435)
+2026-08-01 00:30:48,083 - __main__ - INFO - بدء العمل على الحساب 5857307152 (306/1435)
+2026-08-01 00:30:48,120 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,131 - __main__ - INFO - بدء العمل على الحساب 5857303703 (308/1435)
+2026-08-01 00:30:48,224 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,237 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,237 - __main__ - INFO - بدء العمل على الحساب 5857304393 (309/1435)
+2026-08-01 00:30:48,243 - __main__ - INFO - بدء العمل على الحساب 5857298741 (310/1435)
+2026-08-01 00:30:48,347 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,353 - __main__ - INFO - بدء العمل على الحساب 5857305754 (311/1435)
+2026-08-01 00:30:48,426 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,436 - __main__ - INFO - بدء العمل على الحساب 5857303373 (312/1435)
+2026-08-01 00:30:48,547 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,553 - __main__ - INFO - بدء العمل على الحساب 5857303951 (313/1435)
+2026-08-01 00:30:48,575 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,582 - __main__ - INFO - بدء العمل على الحساب 5857304704 (314/1435)
+2026-08-01 00:30:48,611 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,618 - __main__ - INFO - بدء العمل على الحساب 5857306111 (315/1435)
+2026-08-01 00:30:48,915 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:48,928 - __main__ - INFO - بدء العمل على الحساب 5857304821 (316/1435)
+2026-08-01 00:30:49,123 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,135 - __main__ - INFO - بدء العمل على الحساب 5857302958 (317/1435)
+2026-08-01 00:30:49,137 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,160 - __main__ - INFO - بدء العمل على الحساب 5857302236 (318/1435)
+2026-08-01 00:30:49,254 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,261 - __main__ - INFO - بدء العمل على الحساب 5857305964 (319/1435)
+2026-08-01 00:30:49,390 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,398 - __main__ - INFO - بدء العمل على الحساب 5857300808 (320/1435)
+2026-08-01 00:30:49,415 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,421 - __main__ - INFO - بدء العمل على الحساب 5857308114 (321/1435)
+2026-08-01 00:30:49,517 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,519 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,531 - __main__ - INFO - بدء العمل على الحساب 5857305755 (322/1435)
+2026-08-01 00:30:49,524 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,541 - __main__ - INFO - بدء العمل على الحساب 5857305607 (323/1435)
+2026-08-01 00:30:49,557 - __main__ - INFO - بدء العمل على الحساب 5857298658 (324/1435)
+2026-08-01 00:30:49,592 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,599 - __main__ - INFO - بدء العمل على الحساب 5857307388 (325/1435)
+2026-08-01 00:30:49,627 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,636 - __main__ - INFO - بدء العمل على الحساب 5857300779 (326/1435)
+2026-08-01 00:30:49,673 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,679 - __main__ - INFO - بدء العمل على الحساب 5857307396 (327/1435)
+2026-08-01 00:30:49,776 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,782 - __main__ - INFO - بدء العمل على الحساب 5857306560 (328/1435)
+2026-08-01 00:30:49,904 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:49,910 - __main__ - INFO - بدء العمل على الحساب 5857304041 (329/1435)
+2026-08-01 00:30:50,101 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:50,109 - __main__ - INFO - بدء العمل على الحساب 5857306170 (330/1435)
+2026-08-01 00:30:50,439 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:50,444 - __main__ - INFO - بدء العمل على الحساب 5857305396 (331/1435)
+2026-08-01 00:30:50,475 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:50,481 - __main__ - INFO - بدء العمل على الحساب 5857305950 (332/1435)
+2026-08-01 00:30:50,555 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:50,563 - __main__ - INFO - بدء العمل على الحساب 5857302578 (333/1435)
+2026-08-01 00:30:50,989 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,000 - __main__ - INFO - بدء العمل على الحساب 5857306366 (334/1435)
+2026-08-01 00:30:51,107 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,119 - __main__ - INFO - بدء العمل على الحساب 5857302466 (335/1435)
+2026-08-01 00:30:51,153 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,158 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,165 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,171 - __main__ - INFO - بدء العمل على الحساب 5857305569 (336/1435)
+2026-08-01 00:30:51,188 - __main__ - INFO - بدء العمل على الحساب 5857303892 (337/1435)
+2026-08-01 00:30:51,191 - __main__ - INFO - بدء العمل على الحساب 5857302881 (338/1435)
+2026-08-01 00:30:51,351 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,352 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,357 - __main__ - INFO - بدء العمل على الحساب 5857303706 (339/1435)
+2026-08-01 00:30:51,363 - __main__ - INFO - بدء العمل على الحساب 5857306691 (340/1435)
+2026-08-01 00:30:51,385 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,387 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,401 - __main__ - INFO - بدء العمل على الحساب 5857304834 (341/1435)
+2026-08-01 00:30:51,402 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,409 - __main__ - INFO - بدء العمل على الحساب 5857304845 (342/1435)
+2026-08-01 00:30:51,423 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,419 - __main__ - INFO - بدء العمل على الحساب 5857305248 (343/1435)
+2026-08-01 00:30:51,435 - __main__ - INFO - بدء العمل على الحساب 5857305119 (344/1435)
+2026-08-01 00:30:51,559 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,565 - __main__ - INFO - بدء العمل على الحساب 5857301127 (345/1435)
+2026-08-01 00:30:51,572 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:51,577 - __main__ - INFO - بدء العمل على الحساب 5857298229 (346/1435)
+2026-08-01 00:30:52,147 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,155 - __main__ - INFO - بدء العمل على الحساب 5857302872 (347/1435)
+2026-08-01 00:30:52,312 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,317 - __main__ - INFO - بدء العمل على الحساب 5857303360 (348/1435)
+2026-08-01 00:30:52,386 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,392 - __main__ - INFO - بدء العمل على الحساب 5857304644 (349/1435)
+2026-08-01 00:30:52,402 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,409 - __main__ - INFO - بدء العمل على الحساب 5862332403 (350/1435)
+2026-08-01 00:30:52,559 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,570 - __main__ - INFO - بدء العمل على الحساب 5862332455 (351/1435)
+2026-08-01 00:30:52,603 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,611 - __main__ - INFO - بدء العمل على الحساب 5862340004 (352/1435)
+2026-08-01 00:30:52,662 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,670 - __main__ - INFO - بدء العمل على الحساب 5862340012 (353/1435)
+2026-08-01 00:30:52,854 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,859 - __main__ - INFO - بدء العمل على الحساب 5862340017 (354/1435)
+2026-08-01 00:30:52,913 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,920 - __main__ - INFO - بدء العمل على الحساب 5862340089 (355/1435)
+2026-08-01 00:30:52,956 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,962 - __main__ - INFO - بدء العمل على الحساب 5862340109 (356/1435)
+2026-08-01 00:30:52,975 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:52,983 - __main__ - INFO - بدء العمل على الحساب 5862340117 (357/1435)
+2026-08-01 00:30:53,080 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:53,086 - __main__ - INFO - بدء العمل على الحساب 5862340192 (358/1435)
+2026-08-01 00:30:53,120 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:53,125 - __main__ - INFO - بدء العمل على الحساب 5862340252 (359/1435)
+2026-08-01 00:30:54,129 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,134 - __main__ - INFO - بدء العمل على الحساب 5862340214 (360/1435)
+2026-08-01 00:30:54,153 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,158 - __main__ - INFO - بدء العمل على الحساب 5862342486 (361/1435)
+2026-08-01 00:30:54,236 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,245 - __main__ - INFO - بدء العمل على الحساب 5862343166 (362/1435)
+2026-08-01 00:30:54,246 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,261 - __main__ - INFO - بدء العمل على الحساب 5862344192 (363/1435)
+2026-08-01 00:30:54,262 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,278 - __main__ - INFO - بدء العمل على الحساب 5862344560 (364/1435)
+2026-08-01 00:30:54,279 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,290 - __main__ - INFO - بدء العمل على الحساب 5862345226 (365/1435)
+2026-08-01 00:30:54,434 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,439 - __main__ - INFO - بدء العمل على الحساب 5862346518 (366/1435)
+2026-08-01 00:30:54,499 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,505 - __main__ - INFO - بدء العمل على الحساب 5862344799 (367/1435)
+2026-08-01 00:30:54,590 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,597 - __main__ - INFO - بدء العمل على الحساب 5862346954 (368/1435)
+2026-08-01 00:30:54,605 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,611 - __main__ - INFO - بدء العمل على الحساب 5862347078 (369/1435)
+2026-08-01 00:30:54,620 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,625 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,638 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,646 - __main__ - INFO - بدء العمل على الحساب 5862347452 (370/1435)
+2026-08-01 00:30:54,664 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,664 - __main__ - INFO - بدء العمل على الحساب 5862344901 (372/1435)
+2026-08-01 00:30:54,649 - __main__ - INFO - بدء العمل على الحساب 5862347573 (371/1435)
+2026-08-01 00:30:54,677 - __main__ - INFO - بدء العمل على الحساب 5862347842 (373/1435)
+2026-08-01 00:30:54,699 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,708 - __main__ - INFO - بدء العمل على الحساب 5862348028 (374/1435)
+2026-08-01 00:30:54,739 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:54,747 - __main__ - INFO - بدء العمل على الحساب 5862348050 (375/1435)
+2026-08-01 00:30:55,015 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:55,021 - __main__ - INFO - بدء العمل على الحساب 5862348168 (376/1435)
+2026-08-01 00:30:55,332 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:55,339 - __main__ - INFO - بدء العمل على الحساب 5862348408 (377/1435)
+2026-08-01 00:30:55,607 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:55,616 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:55,613 - __main__ - INFO - بدء العمل على الحساب 5862348493 (378/1435)
+2026-08-01 00:30:55,626 - __main__ - INFO - بدء العمل على الحساب 5862348640 (379/1435)
+2026-08-01 00:30:55,901 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:55,907 - __main__ - INFO - بدء العمل على الحساب 5862348888 (380/1435)
+2026-08-01 00:30:55,915 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:55,921 - __main__ - INFO - بدء العمل على الحساب 5862349026 (381/1435)
+2026-08-01 00:30:55,979 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:55,985 - __main__ - INFO - بدء العمل على الحساب 5862349145 (382/1435)
+2026-08-01 00:30:56,018 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,029 - __main__ - INFO - بدء العمل على الحساب 5862349721 (383/1435)
+2026-08-01 00:30:56,055 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,061 - __main__ - INFO - بدء العمل على الحساب 5862350193 (384/1435)
+2026-08-01 00:30:56,229 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,241 - __main__ - INFO - بدء العمل على الحساب 5862349370 (385/1435)
+2026-08-01 00:30:56,261 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,262 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,271 - __main__ - INFO - بدء العمل على الحساب 5862351265 (386/1435)
+2026-08-01 00:30:56,285 - __main__ - INFO - بدء العمل على الحساب 5862349539 (387/1435)
+2026-08-01 00:30:56,343 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,354 - __main__ - INFO - بدء العمل على الحساب 5862352021 (388/1435)
+2026-08-01 00:30:56,431 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,437 - __main__ - INFO - بدء العمل على الحساب 5862352552 (389/1435)
+2026-08-01 00:30:56,605 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,612 - __main__ - INFO - بدء العمل على الحساب 5862352649 (390/1435)
+2026-08-01 00:30:56,769 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,773 - __main__ - INFO - بدء العمل على الحساب 5862352934 (391/1435)
+2026-08-01 00:30:56,782 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,789 - __main__ - INFO - بدء العمل على الحساب 5862353700 (392/1435)
+2026-08-01 00:30:56,898 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,909 - __main__ - INFO - بدء العمل على الحساب 5862353641 (393/1435)
+2026-08-01 00:30:56,932 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:56,938 - __main__ - INFO - بدء العمل على الحساب 5862354264 (394/1435)
+2026-08-01 00:30:57,171 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:57,176 - __main__ - INFO - بدء العمل على الحساب 5862354616 (395/1435)
+2026-08-01 00:30:57,347 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:57,355 - __main__ - INFO - بدء العمل على الحساب 5862355207 (396/1435)
+2026-08-01 00:30:57,430 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:57,435 - __main__ - INFO - بدء العمل على الحساب 5862356015 (397/1435)
+2026-08-01 00:30:57,653 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:57,659 - __main__ - INFO - بدء العمل على الحساب 5862355472 (398/1435)
+2026-08-01 00:30:57,721 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:57,726 - __main__ - INFO - بدء العمل على الحساب 5862356837 (399/1435)
+2026-08-01 00:30:57,760 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:57,767 - __main__ - INFO - بدء العمل على الحساب 5862357394 (400/1435)
+2026-08-01 00:30:57,857 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:57,863 - __main__ - INFO - بدء العمل على الحساب 5862356675 (401/1435)
+2026-08-01 00:30:57,997 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,005 - __main__ - INFO - بدء العمل على الحساب 5862357729 (402/1435)
+2026-08-01 00:30:58,006 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,015 - __main__ - INFO - بدء العمل على الحساب 5862358148 (403/1435)
+2026-08-01 00:30:58,060 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,065 - __main__ - INFO - بدء العمل على الحساب 5862358143 (404/1435)
+2026-08-01 00:30:58,225 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,234 - __main__ - INFO - بدء العمل على الحساب 5862358947 (405/1435)
+2026-08-01 00:30:58,245 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,250 - __main__ - INFO - بدء العمل على الحساب 5862358906 (406/1435)
+2026-08-01 00:30:58,351 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,362 - __main__ - INFO - بدء العمل على الحساب 5862359230 (407/1435)
+2026-08-01 00:30:58,364 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,376 - __main__ - INFO - بدء العمل على الحساب 5862359176 (408/1435)
+2026-08-01 00:30:58,488 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,499 - __main__ - INFO - بدء العمل على الحساب 5862359561 (409/1435)
+2026-08-01 00:30:58,523 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,529 - __main__ - INFO - بدء العمل على الحساب 5862359888 (410/1435)
+2026-08-01 00:30:58,604 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,614 - __main__ - INFO - بدء العمل على الحساب 5862359952 (411/1435)
+2026-08-01 00:30:58,643 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d35450>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:58,643 - __main__ - INFO - بدء العمل على الحساب 5862360090 (412/1435)
+2026-08-01 00:30:58,726 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:58,731 - __main__ - INFO - بدء العمل على الحساب 5862360132 (413/1435)
+2026-08-01 00:30:59,055 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,067 - __main__ - INFO - بدء العمل على الحساب 5862360346 (414/1435)
+2026-08-01 00:30:59,068 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,081 - __main__ - INFO - بدء العمل على الحساب 5862359670 (415/1435)
+2026-08-01 00:30:59,093 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,094 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,103 - __main__ - INFO - بدء العمل على الحساب 5862360382 (416/1435)
+2026-08-01 00:30:59,109 - __main__ - INFO - بدء العمل على الحساب 5862360505 (417/1435)
+2026-08-01 00:30:59,582 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,593 - __main__ - INFO - بدء العمل على الحساب 5862360857 (418/1435)
+2026-08-01 00:30:59,622 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,626 - __main__ - INFO - بدء العمل على الحساب 5862360894 (419/1435)
+2026-08-01 00:30:59,660 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d34b90>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:30:59,661 - __main__ - INFO - بدء العمل على الحساب 5862361050 (420/1435)
+2026-08-01 00:30:59,775 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,779 - __main__ - INFO - بدء العمل على الحساب 5862361106 (421/1435)
+2026-08-01 00:30:59,813 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,819 - __main__ - INFO - بدء العمل على الحساب 5862361110 (422/1435)
+2026-08-01 00:30:59,846 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,846 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:30:59,853 - __main__ - INFO - بدء العمل على الحساب 5862361160 (423/1435)
+2026-08-01 00:30:59,858 - __main__ - INFO - بدء العمل على الحساب 5862361234 (424/1435)
+2026-08-01 00:31:00,123 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:00,125 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:00,131 - __main__ - INFO - بدء العمل على الحساب 5862361236 (425/1435)
+2026-08-01 00:31:00,136 - __main__ - INFO - بدء العمل على الحساب 5862361259 (426/1435)
+2026-08-01 00:31:00,284 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:00,290 - __main__ - INFO - بدء العمل على الحساب 5862361331 (427/1435)
+2026-08-01 00:31:00,461 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d356d0>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:31:00,463 - __main__ - INFO - بدء العمل على الحساب 5862361355 (428/1435)
+2026-08-01 00:31:01,383 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:01,403 - __main__ - INFO - بدء العمل على الحساب 5862361397 (429/1435)
+2026-08-01 00:31:01,526 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:01,547 - __main__ - INFO - بدء العمل على الحساب 5862361464 (430/1435)
+2026-08-01 00:31:01,836 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:01,850 - __main__ - INFO - بدء العمل على الحساب 5862361507 (431/1435)
+2026-08-01 00:31:02,204 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,212 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,220 - __main__ - INFO - بدء العمل على الحساب 5862361521 (432/1435)
+2026-08-01 00:31:02,236 - __main__ - INFO - بدء العمل على الحساب 5862361618 (433/1435)
+2026-08-01 00:31:02,246 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,252 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,272 - __main__ - INFO - بدء العمل على الحساب 5862361658 (434/1435)
+2026-08-01 00:31:02,289 - __main__ - INFO - بدء العمل على الحساب 5862361766 (435/1435)
+2026-08-01 00:31:02,610 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,619 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,622 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,637 - __main__ - INFO - بدء العمل على الحساب 5862361812 (436/1435)
+2026-08-01 00:31:02,645 - __main__ - INFO - بدء العمل على الحساب 5862361825 (437/1435)
+2026-08-01 00:31:02,659 - __main__ - INFO - بدء العمل على الحساب 5862361904 (438/1435)
+2026-08-01 00:31:02,715 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,730 - __main__ - INFO - بدء العمل على الحساب 5862361954 (439/1435)
+2026-08-01 00:31:02,831 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,845 - __main__ - INFO - بدء العمل على الحساب 5862361945 (440/1435)
+2026-08-01 00:31:02,929 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:02,949 - __main__ - INFO - بدء العمل على الحساب 5862362056 (441/1435)
+2026-08-01 00:31:03,107 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:03,128 - __main__ - INFO - بدء العمل على الحساب 5862362091 (442/1435)
+2026-08-01 00:31:03,168 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:03,180 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:03,190 - __main__ - INFO - بدء العمل على الحساب 5862362143 (443/1435)
+2026-08-01 00:31:03,212 - __main__ - INFO - بدء العمل على الحساب 5862362198 (444/1435)
+2026-08-01 00:31:03,932 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:03,943 - __main__ - INFO - بدء العمل على الحساب 5862362207 (445/1435)
+2026-08-01 00:31:04,335 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:04,357 - __main__ - INFO - بدء العمل على الحساب 5862362294 (446/1435)
+2026-08-01 00:31:04,690 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:04,703 - __main__ - INFO - بدء العمل على الحساب 5862362331 (447/1435)
+2026-08-01 00:31:04,786 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:04,797 - __main__ - INFO - بدء العمل على الحساب 5862362361 (448/1435)
+2026-08-01 00:31:04,934 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:04,953 - __main__ - INFO - بدء العمل على الحساب 5862362469 (449/1435)
+2026-08-01 00:31:05,108 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:05,123 - __main__ - INFO - بدء العمل على الحساب 5862316086 (450/1435)
+2026-08-01 00:31:05,307 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:05,317 - __main__ - INFO - بدء العمل على الحساب 5862316093 (451/1435)
+2026-08-01 00:31:05,441 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:05,457 - __main__ - INFO - بدء العمل على الحساب 5862316107 (452/1435)
+2026-08-01 00:31:05,775 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:05,791 - __main__ - INFO - بدء العمل على الحساب 5862316189 (453/1435)
+2026-08-01 00:31:05,866 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:05,870 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:05,897 - __main__ - INFO - بدء العمل على الحساب 5862316209 (454/1435)
+2026-08-01 00:31:05,897 - __main__ - INFO - بدء العمل على الحساب 5862316188 (455/1435)
+2026-08-01 00:31:05,973 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:05,996 - __main__ - INFO - بدء العمل على الحساب 5862316326 (456/1435)
+2026-08-01 00:31:06,046 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:06,060 - __main__ - INFO - بدء العمل على الحساب 5862316328 (457/1435)
+2026-08-01 00:31:06,131 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:06,146 - __main__ - INFO - بدء العمل على الحساب 5862316350 (458/1435)
+2026-08-01 00:31:06,297 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:06,315 - __main__ - INFO - بدء العمل على الحساب 5862316454 (459/1435)
+2026-08-01 00:31:06,382 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:06,400 - __main__ - INFO - بدء العمل على الحساب 5862316452 (460/1435)
+2026-08-01 00:31:06,591 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:06,603 - __main__ - INFO - بدء العمل على الحساب 5862316478 (461/1435)
+2026-08-01 00:31:06,651 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:06,666 - __main__ - INFO - بدء العمل على الحساب 5862316555 (462/1435)
+2026-08-01 00:31:07,960 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:07,973 - __main__ - INFO - بدء العمل على الحساب 5862316562 (463/1435)
+2026-08-01 00:31:08,250 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d347d0>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:31:08,251 - __main__ - INFO - بدء العمل على الحساب 5862316571 (464/1435)
+2026-08-01 00:31:09,554 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:09,568 - __main__ - INFO - بدء العمل على الحساب 5862316658 (465/1435)
+2026-08-01 00:31:12,289 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:12,301 - __main__ - INFO - بدء العمل على الحساب 5862316661 (466/1435)
+2026-08-01 00:31:12,751 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d15810>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:31:12,752 - __main__ - INFO - بدء العمل على الحساب 5862316693 (467/1435)
+2026-08-01 00:31:12,886 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:12,908 - __main__ - INFO - بدء العمل على الحساب 5862316766 (468/1435)
+2026-08-01 00:31:13,197 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:13,210 - __main__ - INFO - بدء العمل على الحساب 5862316774 (469/1435)
+2026-08-01 00:31:13,324 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:13,337 - __main__ - INFO - بدء العمل على الحساب 5862317402 (470/1435)
+2026-08-01 00:31:13,878 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:13,901 - __main__ - INFO - بدء العمل على الحساب 5862318873 (471/1435)
+2026-08-01 00:31:14,213 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:14,226 - __main__ - INFO - بدء العمل على الحساب 5862319061 (472/1435)
+2026-08-01 00:31:14,391 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:14,407 - __main__ - INFO - بدء العمل على الحساب 5862319527 (473/1435)
+2026-08-01 00:31:14,741 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:14,759 - __main__ - INFO - بدء العمل على الحساب 5862320087 (474/1435)
+2026-08-01 00:31:14,847 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:14,872 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:14,891 - __main__ - INFO - بدء العمل على الحساب 5862320124 (475/1435)
+2026-08-01 00:31:14,903 - __main__ - INFO - بدء العمل على الحساب 5862320420 (476/1435)
+2026-08-01 00:31:15,062 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,076 - __main__ - INFO - بدء العمل على الحساب 5862320797 (477/1435)
+2026-08-01 00:31:15,144 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,149 - __main__ - INFO - بدء العمل على الحساب 5862320818 (478/1435)
+2026-08-01 00:31:15,153 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,173 - __main__ - INFO - بدء العمل على الحساب 5862321109 (479/1435)
+2026-08-01 00:31:15,215 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,226 - __main__ - INFO - بدء العمل على الحساب 5862321401 (480/1435)
+2026-08-01 00:31:15,386 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,387 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,404 - __main__ - INFO - بدء العمل على الحساب 5862321472 (481/1435)
+2026-08-01 00:31:15,412 - __main__ - INFO - بدء العمل على الحساب 5862321740 (482/1435)
+2026-08-01 00:31:15,683 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,696 - __main__ - INFO - بدء العمل على الحساب 5862321935 (483/1435)
+2026-08-01 00:31:15,951 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:15,962 - __main__ - INFO - بدء العمل على الحساب 5862322026 (484/1435)
+2026-08-01 00:31:16,459 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:16,468 - __main__ - INFO - بدء العمل على الحساب 5862322265 (485/1435)
+2026-08-01 00:31:16,714 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:16,725 - __main__ - INFO - بدء العمل على الحساب 5862322519 (486/1435)
+2026-08-01 00:31:17,319 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='loginbp.ggpolarbear.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:31:17,320 - __main__ - INFO - بدء العمل على الحساب 5862322596 (487/1435)
+2026-08-01 00:31:17,410 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:17,431 - __main__ - INFO - بدء العمل على الحساب 5862322808 (488/1435)
+2026-08-01 00:31:17,931 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:17,943 - __main__ - INFO - بدء العمل على الحساب 5862322978 (489/1435)
+2026-08-01 00:31:17,947 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:17,969 - __main__ - INFO - بدء العمل على الحساب 5862323001 (490/1435)
+2026-08-01 00:31:17,992 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:18,009 - __main__ - INFO - بدء العمل على الحساب 5862323452 (491/1435)
+2026-08-01 00:31:18,051 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:18,072 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:18,078 - __main__ - INFO - بدء العمل على الحساب 5862323596 (492/1435)
+2026-08-01 00:31:18,085 - __main__ - INFO - بدء العمل على الحساب 5862323998 (493/1435)
+2026-08-01 00:31:18,131 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:18,148 - __main__ - INFO - بدء العمل على الحساب 5862324008 (494/1435)
+2026-08-01 00:31:18,371 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:31:18,375 - __main__ - INFO - بدء العمل على الحساب 5862323655 (495/1435)
+2026-08-01 00:31:18,684 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:18,698 - __main__ - INFO - بدء العمل على الحساب 5862324353 (496/1435)
+2026-08-01 00:31:19,137 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:19,150 - __main__ - INFO - بدء العمل على الحساب 5862324390 (497/1435)
+2026-08-01 00:31:19,259 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:19,270 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:19,285 - __main__ - INFO - بدء العمل على الحساب 5862324448 (498/1435)
+2026-08-01 00:31:19,302 - __main__ - INFO - بدء العمل على الحساب 5862324885 (499/1435)
+2026-08-01 00:31:19,734 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:19,752 - __main__ - INFO - بدء العمل على الحساب 5862324991 (500/1435)
+2026-08-01 00:31:19,793 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:19,811 - __main__ - INFO - بدء العمل على الحساب 5862325094 (501/1435)
+2026-08-01 00:31:19,928 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:19,942 - __main__ - INFO - بدء العمل على الحساب 5862325499 (502/1435)
+2026-08-01 00:31:20,115 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Read timed out. (read timeout=10)
+2026-08-01 00:31:20,116 - __main__ - INFO - بدء العمل على الحساب 5862325711 (503/1435)
+2026-08-01 00:31:20,641 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:20,665 - __main__ - INFO - بدء العمل على الحساب 5862326006 (504/1435)
+2026-08-01 00:31:21,657 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:21,672 - __main__ - INFO - بدء العمل على الحساب 5862326029 (505/1435)
+2026-08-01 00:31:22,513 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:22,528 - __main__ - INFO - بدء العمل على الحساب 5862326232 (506/1435)
+2026-08-01 00:31:22,971 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:22,987 - __main__ - INFO - بدء العمل على الحساب 5862326377 (507/1435)
+2026-08-01 00:31:23,352 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:23,366 - __main__ - INFO - بدء العمل على الحساب 5862326476 (508/1435)
+2026-08-01 00:31:23,453 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:23,474 - __main__ - INFO - بدء العمل على الحساب 5862326699 (509/1435)
+2026-08-01 00:31:23,574 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:23,589 - __main__ - INFO - بدء العمل على الحساب 5862326800 (510/1435)
+2026-08-01 00:31:23,593 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:23,614 - __main__ - INFO - بدء العمل على الحساب 5862326837 (511/1435)
+2026-08-01 00:31:23,634 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:23,650 - __main__ - INFO - بدء العمل على الحساب 5862327201 (512/1435)
+2026-08-01 00:31:25,121 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:25,135 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:25,143 - __main__ - INFO - بدء العمل على الحساب 5862327276 (513/1435)
+2026-08-01 00:31:25,157 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:25,165 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:25,171 - __main__ - INFO - بدء العمل على الحساب 5862327333 (514/1435)
+2026-08-01 00:31:25,187 - __main__ - INFO - بدء العمل على الحساب 5862327654 (515/1435)
+2026-08-01 00:31:25,209 - __main__ - INFO - بدء العمل على الحساب 5862327701 (516/1435)
+2026-08-01 00:31:25,247 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d34b90>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:31:25,248 - __main__ - INFO - بدء العمل على الحساب 5862327744 (517/1435)
+2026-08-01 00:31:25,748 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:25,759 - __main__ - INFO - بدء العمل على الحساب 5862328080 (518/1435)
+2026-08-01 00:31:26,037 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:26,057 - __main__ - INFO - بدء العمل على الحساب 5862328078 (519/1435)
+2026-08-01 00:31:26,121 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:26,133 - __main__ - INFO - بدء العمل على الحساب 5862328108 (520/1435)
+2026-08-01 00:31:26,282 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:26,294 - __main__ - INFO - بدء العمل على الحساب 5862328500 (521/1435)
+2026-08-01 00:31:26,574 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:26,596 - __main__ - INFO - بدء العمل على الحساب 5862328529 (522/1435)
+2026-08-01 00:31:27,116 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:27,131 - __main__ - INFO - بدء العمل على الحساب 5862328552 (523/1435)
+2026-08-01 00:31:27,877 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:27,888 - __main__ - INFO - بدء العمل على الحساب 5862328793 (524/1435)
+2026-08-01 00:31:28,115 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:28,137 - __main__ - INFO - بدء العمل على الحساب 5862328830 (525/1435)
+2026-08-01 00:31:28,206 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:28,225 - __main__ - INFO - بدء العمل على الحساب 5862328914 (526/1435)
+2026-08-01 00:31:28,615 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:28,619 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:28,625 - __main__ - INFO - بدء العمل على الحساب 5862329191 (527/1435)
+2026-08-01 00:31:28,646 - __main__ - INFO - بدء العمل على الحساب 5862329265 (528/1435)
+2026-08-01 00:31:28,745 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:28,748 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:28,769 - __main__ - INFO - بدء العمل على الحساب 5862329383 (529/1435)
+2026-08-01 00:31:28,779 - __main__ - INFO - بدء العمل على الحساب 5862329582 (530/1435)
+2026-08-01 00:31:28,820 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:28,836 - __main__ - INFO - بدء العمل على الحساب 5862329672 (531/1435)
+2026-08-01 00:31:28,909 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:28,913 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:28,926 - __main__ - INFO - بدء العمل على الحساب 5862329741 (532/1435)
+2026-08-01 00:31:28,932 - __main__ - INFO - بدء العمل على الحساب 5862330090 (533/1435)
+2026-08-01 00:31:28,975 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:28,982 - __main__ - INFO - بدء العمل على الحساب 5862330139 (534/1435)
+2026-08-01 00:31:29,215 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:29,227 - __main__ - INFO - بدء العمل على الحساب 5862330265 (535/1435)
+2026-08-01 00:31:29,274 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:29,277 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:29,296 - __main__ - INFO - بدء العمل على الحساب 5862330572 (536/1435)
+2026-08-01 00:31:29,305 - __main__ - INFO - بدء العمل على الحساب 5862330723 (537/1435)
+2026-08-01 00:31:29,415 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:29,419 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:29,438 - __main__ - INFO - بدء العمل على الحساب 5862330958 (538/1435)
+2026-08-01 00:31:29,445 - __main__ - INFO - بدء العمل على الحساب 5862331071 (539/1435)
+2026-08-01 00:31:29,467 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:29,480 - __main__ - INFO - بدء العمل على الحساب 5862331209 (540/1435)
+2026-08-01 00:31:29,892 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:29,899 - __main__ - INFO - بدء العمل على الحساب 5862331452 (541/1435)
+2026-08-01 00:31:30,211 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:30,219 - __main__ - INFO - بدء العمل على الحساب 5862331507 (542/1435)
+2026-08-01 00:31:30,292 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:30,299 - __main__ - INFO - بدء العمل على الحساب 5862331703 (543/1435)
+2026-08-01 00:31:30,461 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:30,473 - __main__ - INFO - بدء العمل على الحساب 5862331985 (544/1435)
+2026-08-01 00:31:30,505 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:30,514 - __main__ - INFO - بدء العمل على الحساب 5862331989 (545/1435)
+2026-08-01 00:31:30,628 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:30,635 - __main__ - INFO - بدء العمل على الحساب 5862332099 (546/1435)
+2026-08-01 00:31:30,794 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:30,800 - __main__ - INFO - بدء العمل على الحساب 5862332358 (547/1435)
+2026-08-01 00:31:31,016 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,024 - __main__ - INFO - بدء العمل على الحساب 5862290036 (548/1435)
+2026-08-01 00:31:31,089 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,098 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,109 - __main__ - INFO - بدء العمل على الحساب 5862290175 (549/1435)
+2026-08-01 00:31:31,113 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,114 - __main__ - INFO - بدء العمل على الحساب 5862290180 (550/1435)
+2026-08-01 00:31:31,128 - __main__ - INFO - بدء العمل على الحساب 5862290190 (551/1435)
+2026-08-01 00:31:31,142 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,148 - __main__ - INFO - بدء العمل على الحساب 5862290319 (552/1435)
+2026-08-01 00:31:31,158 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,163 - __main__ - INFO - بدء العمل على الحساب 5862290327 (553/1435)
+2026-08-01 00:31:31,490 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,495 - __main__ - INFO - بدء العمل على الحساب 5862290355 (554/1435)
+2026-08-01 00:31:31,512 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,517 - __main__ - INFO - بدء العمل على الحساب 5862290436 (555/1435)
+2026-08-01 00:31:31,638 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,643 - __main__ - INFO - بدء العمل على الحساب 5862290468 (556/1435)
+2026-08-01 00:31:31,661 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,669 - __main__ - INFO - بدء العمل على الحساب 5862290507 (557/1435)
+2026-08-01 00:31:31,755 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,761 - __main__ - INFO - بدء العمل على الحساب 5862290632 (558/1435)
+2026-08-01 00:31:31,851 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,857 - __main__ - INFO - بدء العمل على الحساب 5862290584 (559/1435)
+2026-08-01 00:31:31,977 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:31,985 - __main__ - INFO - بدء العمل على الحساب 5862290664 (560/1435)
+2026-08-01 00:31:32,003 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,009 - __main__ - INFO - بدء العمل على الحساب 5862290867 (561/1435)
+2026-08-01 00:31:32,057 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,063 - __main__ - INFO - بدء العمل على الحساب 5862290846 (562/1435)
+2026-08-01 00:31:32,174 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,179 - __main__ - INFO - بدء العمل على الحساب 5862291003 (563/1435)
+2026-08-01 00:31:32,257 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,264 - __main__ - INFO - بدء العمل على الحساب 5862291022 (564/1435)
+2026-08-01 00:31:32,315 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,331 - __main__ - INFO - بدء العمل على الحساب 5862291093 (565/1435)
+2026-08-01 00:31:32,354 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,359 - __main__ - INFO - بدء العمل على الحساب 5862291168 (566/1435)
+2026-08-01 00:31:32,405 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,415 - __main__ - INFO - بدء العمل على الحساب 5862291179 (567/1435)
+2026-08-01 00:31:32,620 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,631 - __main__ - INFO - بدء العمل على الحساب 5862291267 (568/1435)
+2026-08-01 00:31:32,632 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,647 - __main__ - INFO - بدء العمل على الحساب 5862291366 (569/1435)
+2026-08-01 00:31:32,719 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,725 - __main__ - INFO - بدء العمل على الحساب 5862291661 (570/1435)
+2026-08-01 00:31:32,780 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,788 - __main__ - INFO - بدء العمل على الحساب 5862291578 (571/1435)
+2026-08-01 00:31:32,937 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:32,942 - __main__ - INFO - بدء العمل على الحساب 5862291823 (572/1435)
+2026-08-01 00:31:33,144 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,151 - __main__ - INFO - بدء العمل على الحساب 5862291370 (573/1435)
+2026-08-01 00:31:33,234 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,240 - __main__ - INFO - بدء العمل على الحساب 5862291954 (574/1435)
+2026-08-01 00:31:33,271 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,276 - __main__ - INFO - بدء العمل على الحساب 5862292114 (575/1435)
+2026-08-01 00:31:33,508 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,513 - __main__ - INFO - بدء العمل على الحساب 5862292214 (576/1435)
+2026-08-01 00:31:33,573 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,580 - __main__ - INFO - بدء العمل على الحساب 5862292146 (577/1435)
+2026-08-01 00:31:33,630 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,635 - __main__ - INFO - بدء العمل على الحساب 5862292374 (578/1435)
+2026-08-01 00:31:33,710 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,716 - __main__ - INFO - بدء العمل على الحساب 5862292352 (579/1435)
+2026-08-01 00:31:33,752 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,762 - __main__ - INFO - بدء العمل على الحساب 5862292684 (580/1435)
+2026-08-01 00:31:33,963 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:33,976 - __main__ - INFO - بدء العمل على الحساب 5862292515 (581/1435)
+2026-08-01 00:31:34,001 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:34,006 - __main__ - INFO - بدء العمل على الحساب 5862292853 (582/1435)
+2026-08-01 00:31:34,015 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:34,023 - __main__ - INFO - بدء العمل على الحساب 5862293327 (583/1435)
+2026-08-01 00:31:34,623 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:34,627 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:34,634 - __main__ - INFO - بدء العمل على الحساب 5862292972 (584/1435)
+2026-08-01 00:31:34,640 - __main__ - INFO - بدء العمل على الحساب 5862293589 (585/1435)
+2026-08-01 00:31:34,737 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:34,745 - __main__ - INFO - بدء العمل على الحساب 5862293648 (586/1435)
+2026-08-01 00:31:34,859 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:34,870 - __main__ - INFO - بدء العمل على الحساب 5862292754 (587/1435)
+2026-08-01 00:31:34,954 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:34,959 - __main__ - INFO - بدء العمل على الحساب 5862300058 (588/1435)
+2026-08-01 00:31:34,998 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:35,013 - __main__ - INFO - بدء العمل على الحساب 5862293792 (589/1435)
+2026-08-01 00:31:35,022 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,031 - __main__ - INFO - بدء العمل على الحساب 5862293854 (590/1435)
+2026-08-01 00:31:35,034 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,042 - __main__ - INFO - بدء العمل على الحساب 5862300841 (591/1435)
+2026-08-01 00:31:35,148 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,156 - __main__ - INFO - بدء العمل على الحساب 5862300557 (592/1435)
+2026-08-01 00:31:35,239 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,244 - __main__ - INFO - بدء العمل على الحساب 5862301130 (593/1435)
+2026-08-01 00:31:35,376 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,381 - __main__ - INFO - بدء العمل على الحساب 5862301214 (594/1435)
+2026-08-01 00:31:35,585 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,598 - __main__ - INFO - بدء العمل على الحساب 5862301400 (595/1435)
+2026-08-01 00:31:35,858 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,873 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,874 - __main__ - INFO - بدء العمل على الحساب 5862301552 (596/1435)
+2026-08-01 00:31:35,881 - __main__ - INFO - بدء العمل على الحساب 5862301806 (597/1435)
+2026-08-01 00:31:35,900 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:35,907 - __main__ - INFO - بدء العمل على الحساب 5862301899 (598/1435)
+2026-08-01 00:31:36,121 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:36,130 - __main__ - INFO - بدء العمل على الحساب 5862302079 (599/1435)
+2026-08-01 00:31:36,171 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:36,176 - __main__ - INFO - بدء العمل على الحساب 5862302405 (600/1435)
+2026-08-01 00:31:36,340 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:36,349 - __main__ - INFO - بدء العمل على الحساب 5862302412 (601/1435)
+2026-08-01 00:31:36,599 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:36,606 - __main__ - INFO - بدء العمل على الحساب 5862302667 (602/1435)
+2026-08-01 00:31:36,678 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:36,685 - __main__ - INFO - بدء العمل على الحساب 5862303013 (603/1435)
+2026-08-01 00:31:36,926 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:36,933 - __main__ - INFO - بدء العمل على الحساب 5862303026 (604/1435)
+2026-08-01 00:31:37,223 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,231 - __main__ - INFO - بدء العمل على الحساب 5862303137 (605/1435)
+2026-08-01 00:31:37,259 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,265 - __main__ - INFO - بدء العمل على الحساب 5862303445 (606/1435)
+2026-08-01 00:31:37,345 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,354 - __main__ - INFO - بدء العمل على الحساب 5862303464 (607/1435)
+2026-08-01 00:31:37,371 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,378 - __main__ - INFO - بدء العمل على الحساب 5862303565 (608/1435)
+2026-08-01 00:31:37,491 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,496 - __main__ - INFO - بدء العمل على الحساب 5862303966 (609/1435)
+2026-08-01 00:31:37,501 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,503 - __main__ - ERROR - generate_token error: 404 Client Error: Not Found for url: https://loginbp.ggpolarbear.com/MajorLogin
+2026-08-01 00:31:37,518 - __main__ - INFO - بدء العمل على الحساب 5862304006 (610/1435)
+2026-08-01 00:31:37,514 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,519 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,551 - __main__ - INFO - بدء العمل على الحساب 5862304402 (612/1435)
+2026-08-01 00:31:37,547 - __main__ - INFO - بدء العمل على الحساب 5862304123 (611/1435)
+2026-08-01 00:31:37,561 - __main__ - INFO - بدء العمل على الحساب 5862304422 (613/1435)
+2026-08-01 00:31:37,582 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,592 - __main__ - INFO - بدء العمل على الحساب 5862304516 (614/1435)
+2026-08-01 00:31:37,776 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,783 - __main__ - INFO - بدء العمل على الحساب 5862304788 (615/1435)
+2026-08-01 00:31:37,844 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,858 - __main__ - INFO - بدء العمل على الحساب 5862304807 (616/1435)
+2026-08-01 00:31:37,927 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:37,934 - __main__ - INFO - بدء العمل على الحساب 5862305029 (617/1435)
+2026-08-01 00:31:38,117 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,123 - __main__ - INFO - بدء العمل على الحساب 5862305291 (618/1435)
+2026-08-01 00:31:38,340 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,347 - __main__ - INFO - بدء العمل على الحساب 5862305319 (619/1435)
+2026-08-01 00:31:38,417 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,425 - __main__ - INFO - بدء العمل على الحساب 5862305508 (620/1435)
+2026-08-01 00:31:38,532 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,540 - __main__ - INFO - بدء العمل على الحساب 5862305688 (621/1435)
+2026-08-01 00:31:38,577 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,582 - __main__ - INFO - بدء العمل على الحساب 5862305700 (622/1435)
+2026-08-01 00:31:38,730 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,738 - __main__ - INFO - بدء العمل على الحساب 5862305934 (623/1435)
+2026-08-01 00:31:38,826 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,833 - __main__ - INFO - بدء العمل على الحساب 5862306058 (624/1435)
+2026-08-01 00:31:38,904 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,911 - __main__ - INFO - بدء العمل على الحساب 5862306103 (625/1435)
+2026-08-01 00:31:38,930 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:38,934 - __main__ - INFO - بدء العمل على الحساب 5862306306 (626/1435)
+2026-08-01 00:31:39,105 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:39,113 - __main__ - INFO - بدء العمل على الحساب 5862306418 (627/1435)
+2026-08-01 00:31:39,250 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:39,256 - __main__ - INFO - بدء العمل على الحساب 5862306667 (628/1435)
+2026-08-01 00:31:39,431 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:39,432 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:39,434 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:39,440 - __main__ - INFO - بدء العمل على الحساب 5862306684 (629/1435)
+2026-08-01 00:31:39,446 - __main__ - INFO - بدء العمل على الحساب 5862306806 (630/1435)
+2026-08-01 00:31:39,451 - __main__ - INFO - بدء العمل على الحساب 5862307010 (631/1435)
+2026-08-01 00:31:39,543 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:39,549 - __main__ - INFO - بدء العمل على الحساب 5862307027 (632/1435)
+2026-08-01 00:31:40,835 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:40,842 - __main__ - INFO - بدء العمل على الحساب 5862307180 (633/1435)
+2026-08-01 00:31:40,910 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:40,917 - __main__ - INFO - بدء العمل على الحساب 5862307379 (634/1435)
+2026-08-01 00:31:40,972 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:40,980 - __main__ - INFO - بدء العمل على الحساب 5862307404 (635/1435)
+2026-08-01 00:31:41,031 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:41,041 - __main__ - INFO - بدء العمل على الحساب 5862307575 (636/1435)
+2026-08-01 00:31:41,042 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:41,055 - __main__ - INFO - بدء العمل على الحساب 5862307716 (637/1435)
+2026-08-01 00:31:41,066 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:41,072 - __main__ - INFO - بدء العمل على الحساب 5862307736 (638/1435)
+2026-08-01 00:31:41,153 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d15a90>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:31:41,154 - __main__ - INFO - بدء العمل على الحساب 5862307892 (639/1435)
+2026-08-01 00:31:41,509 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d17c50>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:31:41,510 - __main__ - INFO - بدء العمل على الحساب 5862307991 (640/1435)
+2026-08-01 00:31:41,594 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:41,600 - __main__ - INFO - بدء العمل على الحساب 5862308172 (641/1435)
+2026-08-01 00:31:41,831 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:41,839 - __main__ - INFO - بدء العمل على الحساب 5862308266 (642/1435)
+2026-08-01 00:31:41,898 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:41,903 - __main__ - INFO - بدء العمل على الحساب 5862308311 (643/1435)
+2026-08-01 00:31:42,008 - __main__ - ERROR - generate_token error: HTTPSConnectionPool(host='100067.connect.garena.com', port=443): Max retries exceeded with url: /oauth/guest/token/grant (Caused by ConnectTimeoutError(<HTTPSConnection(host='100067.connect.garena.com', port=443) at 0x7466d34910>, 'Connection to 100067.connect.garena.com timed out. (connect timeout=10)'))
+2026-08-01 00:31:42,009 - __main__ - INFO - بدء العمل على الحساب 5862308501 (644/1435)
+2026-08-01 00:31:42,202 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:42,204 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:42,211 - __main__ - INFO - بدء العمل على الحساب 5862308635 (645/1435)
+2026-08-01 00:31:42,217 - __main__ - INFO - بدء العمل على الحساب 5862308632 (646/1435)
+2026-08-01 00:31:42,392 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:42,398 - __main__ - INFO - بدء العمل على الحساب 5862308779 (647/1435)
+2026-08-01 00:31:42,406 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:42,412 - __main__ - INFO - بدء العمل على الحساب 5809543461 (648/1435)
+2026-08-01 00:31:42,594 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:42,600 - __main__ - INFO - بدء العمل على الحساب 5809544412 (649/1435)
+2026-08-01 00:31:42,629 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:42,639 - __main__ - INFO - بدء العمل على الحساب 5809547102 (650/1435)
+2026-08-01 00:31:42,677 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:42,682 - __main__ - INFO - بدء العمل على الحساب 5809548744 (651/1435)
+2026-08-01 00:31:43,005 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:43,011 - __main__ - INFO - بدء العمل على الحساب 5809550273 (652/1435)
+2026-08-01 00:31:43,859 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:43,862 - __main__ - INFO - بدء العمل على الحساب 5809552715 (653/1435)
+2026-08-01 00:31:43,867 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:43,873 - __main__ - INFO - بدء العمل على الحساب 5809553257 (654/1435)
+2026-08-01 00:31:44,040 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,045 - __main__ - INFO - بدء العمل على الحساب 5809553486 (655/1435)
+2026-08-01 00:31:44,102 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,104 - __main__ - INFO - بدء العمل على الحساب 5809553662 (656/1435)
+2026-08-01 00:31:44,109 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,119 - __main__ - INFO - بدء العمل على الحساب 5809554055 (657/1435)
+2026-08-01 00:31:44,129 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,137 - __main__ - INFO - بدء العمل على الحساب 5809554995 (658/1435)
+2026-08-01 00:31:44,216 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,224 - __main__ - INFO - بدء العمل على الحساب 5809555351 (659/1435)
+2026-08-01 00:31:44,238 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,246 - __main__ - INFO - بدء العمل على الحساب 5809555511 (660/1435)
+2026-08-01 00:31:44,373 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,378 - __main__ - INFO - بدء العمل على الحساب 5809555644 (661/1435)
+2026-08-01 00:31:44,435 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant
+2026-08-01 00:31:44,439 - __main__ - INFO - بدء العمل على الحساب 5809555864 (662/1435)
+2026-08-01 00:31:44,467 - __main__ - ERROR - generate_token error: 429 Client Error: Too Many Requests for url: https://100067.connect.garena.com/oauth/guest/token/grant

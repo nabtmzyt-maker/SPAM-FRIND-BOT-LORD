@@ -15,9 +15,15 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # ====================== الإعدادات ======================
 BOT_TOKEN = "8643065114:AAFtYU_VPpe1IaFmif4uL2qM_2-s_5Ydujg"
-DEVELOPER_IDS = [6129372969, 7859529799]
+DEVELOPER_IDS = [6129372969]
+
+# ====================== إعداد Proxy (اختياري) ======================
+# اتركه فارغاً إذا لم تستخدم Proxy
+PROXY = None  # مثال: {"https": "http://proxy_ip:port"}
 
 bot = telebot.TeleBot(BOT_TOKEN)
+if PROXY:
+    telebot.apihelper.proxy = PROXY
 
 # ====================== التسجيل ======================
 logging.basicConfig(
@@ -78,7 +84,7 @@ def remove_user(user_id):
         return True
     return False
 
-# ====================== دوال التشفير (نفس الكود السابق) ======================
+# ====================== دوال التشفير (نفس السابق) ======================
 ENCRYPTION_KEY = bytes([89, 103, 38, 116, 99, 37, 68, 69, 117, 104, 54, 37, 90, 99, 94, 56])
 ENCRYPTION_IV = bytes([54, 111, 121, 90, 68, 114, 50, 50, 69, 51, 121, 99, 104, 106, 77, 37])
 TEMPLATE_DATA = bytes.fromhex("1a13323032362d30362d32362031343a35353a3339220966726565206669726528013a07322e3132372e354232416e64726f6964204f532039202f204150492d3238202850492f72656c2e636a772e32303232303531382e313134313333294a0848616e6468656c64520c52656c69616e6365204a696f5a045749464960800a68d00572033234307a287838362d3634205353453320535345342e3120535345342e3220415658207c2032343030207c20348001c02e8a010f416472656e6f2028544d292036343092010d4f70656e474c20455320332e309a012b476f6f676c657c33663234633730382d376561312d343832302d626263342d343062613363663534633132a2010c3135322e35392e3134322e38aa0102656eb201203432326635656239356363343962656236353134636632343765393635626566ba010134c2010848616e6468656c64ca01124173757320415355535f4149323430315f41d201025347ea014037333031653161323064663738326265383065326533326364396661666232663664393064336232616530633635333330316534333463313062636565373139f00101ca020c52656c69616e6365204a696fd2020457494649ca03203161633462383065636630343738613434323033626638666163363132306635e003c98102e803e9ea01f003af13f803f7068004dff5018804c981029004dff5019804c98102c80403d204402f646174612f6170702f636f6d2e6474732e66726565666972656d61782d507a41556f7a6a524c66416570397a5a4d58374342673d3d2f6c69622f61726d3634e00402ea046038656261336664616639323739306631393265393464313536643533313231327c2f646174612f6170702f636f6d2e6474732e66726565666972656d61782d507a41556f7a6a524c66416570397a5a4d58374342673d3d2f626173652e61706bf00402f804028a050236349a050a32303139313138303437a80503b205094f70656e474c455333b805ff1fc00504e005b15fea050b616e64726f69645f6d6178f2055c4b7173485433444e7967484c4649516c6c79625a77313847492b6753514d764671665063716c7063305774374a6c78356d6f42503034636a33377049466a4b465755723830634a68712b6e74585358494f577762326232305146303df80583e4068206257b226375725f72617465223a6e756c6c2c22737570706f72745f65746332223a747275657d8806019006019a060134a2060134b20600")
@@ -211,6 +217,7 @@ def send_friend_request(target_id, token):
 running_tasks = {}
 stop_flags = {}
 task_stats = {}
+running_tasks_info = {}
 
 def spam_worker(uid, password, target_id, chat_id, account_index, total_accounts):
     logger.info(f"بدء العمل على الحساب {uid} ({account_index}/{total_accounts})")
@@ -236,8 +243,10 @@ def spam_worker(uid, password, target_id, chat_id, account_index, total_accounts
     return {"uid": uid, "status": "stopped", "sent": sent_count}
 
 def run_spam_task(target_id, chat_id):
-    logger.info(f"🚀 بدء مهمة الإرسال للهدف {target_id}")
+    logger.info(f"🚀 بدء مهمة الإرسال للهدف {target_id} في المحادثة {chat_id}")
     stop_flags[chat_id] = False
+    running_tasks_info[chat_id] = {"target": target_id, "start_time": time.time()}
+    
     total_accounts = len(ACCOUNTS)
     results = []
     with ThreadPoolExecutor(max_workers=min(total_accounts, 20)) as executor:
@@ -253,16 +262,27 @@ def run_spam_task(target_id, chat_id):
                 results.append(future.result(timeout=30))
             except Exception as e:
                 logger.error(f"خطأ في نتيجة: {e}")
+    
     total_sent = sum(r.get("sent", 0) for r in results)
     success_count = sum(1 for r in results if r.get("status") == "stopped")
     fail_count = sum(1 for r in results if r.get("status") == "failed")
-    report = {"status":"finished","target":target_id,"total_sent":total_sent,"success_accounts":success_count,"failed_accounts":fail_count,"details":results}
+    report = {
+        "status": "finished",
+        "target": target_id,
+        "total_sent": total_sent,
+        "success_accounts": success_count,
+        "failed_accounts": fail_count,
+        "details": results
+    }
     task_stats[chat_id] = report
     send_report(chat_id, report)
+    
     if chat_id in running_tasks:
         del running_tasks[chat_id]
     if chat_id in stop_flags:
         del stop_flags[chat_id]
+    if chat_id in running_tasks_info:
+        del running_tasks_info[chat_id]
 
 def send_report(chat_id, report):
     try:
@@ -283,11 +303,10 @@ def send_report(chat_id, report):
     except Exception as e:
         logger.error(f"send_report error: {e}")
 
-# ====================== معالجات الأوامر (بدون ديكورات معقدة) ======================
+# ====================== معالجات الأوامر ======================
 
 @bot.message_handler(commands=['start', 'help'])
 def handle_start(message):
-    # فقط الخاص
     if message.chat.type != "private":
         return
     
@@ -295,29 +314,33 @@ def handle_start(message):
     allowed = is_user_allowed(user_id)
     expiry = get_user_expiry(user_id)
     
+    # ✅ تم إزالة جميع علامات Markdown غير المغلقة، واستخدام نص عادي مع بعض الرموز البسيطة
     text = f"""
-🤖 *بوت إرسال طلبات الصداقة*
+🤖 بوت إرسال طلبات الصداقة المتطور
 
-👤 *حسابك:*
+👤 حسابك:
 • الحالة: {'✅ مفعل' if allowed else '❌ غير مفعل'}
 • الصلاحية: {'دائمة (مطور)' if is_developer(user_id) else (f'تنتهي في {expiry.strftime("%Y-%m-%d %H:%M")}' if expiry else 'غير مشترك')}
 
-📌 *الأوامر المتاحة:*
-/spam {{UID}} - بدء إرسال الطلبات
-/status - عرض حالة المهمة
+📌 الأوامر المتاحة:
+/spam (UID) - بدء إرسال الطلبات
+/stop - إيقاف مهمتك الحالية
+/status - عرض حالة مهمتك
 /myinfo - معلومات صلاحيتك
 
-👑 *للمطورين فقط:*
+👑 للمطورين فقط:
 /accounts - عدد الحسابات
-/adduser {{UID}} {{أيام}} - إضافة مستخدم
-/removeuser {{UID}} - حذف مستخدم
+/adduser (UID) (أيام) - إضافة مستخدم
+/removeuser (UID) - حذف مستخدم
 /users - قائمة المستخدمين
-/stop - إيقاف المهام
+/running - عرض المهام النشطة
+/stopall - إيقاف جميع المهام
 
-💬 المطورين: @LORD1_A @SU_N1
+💬 المطور: @LORD1_A
     """
     try:
-        bot.reply_to(message, text, parse_mode="Markdown")
+        # ✅ إرسال بدون parse_mode لتجنب أخطاء Markdown
+        bot.reply_to(message, text)
     except Exception as e:
         logger.error(f"handle_start error: {e}")
 
@@ -327,28 +350,44 @@ def handle_spam(message):
         return
     user_id = message.from_user.id
     if not is_user_allowed(user_id):
-        bot.reply_to(message, "❌ غير مصرح لك. تواصل مع المطورين.")
+        bot.reply_to(message, "❌ غير مصرح لك. تواصل مع المطور @LORD1_A")
         return
     
     chat_id = message.chat.id
     args = message.text.split()
     if len(args) != 2:
-        bot.reply_to(message, "⚠️ `/spam {UID}`\nمثال: `/spam 5513136279`", parse_mode="Markdown")
+        bot.reply_to(message, "⚠️ /spam (UID)\nمثال: /spam 5513136279")
         return
     target = args[1].strip()
     if not target.isdigit():
         bot.reply_to(message, "❌ UID يجب أن يكون أرقاماً.")
         return
     if chat_id in running_tasks:
-        bot.reply_to(message, "⚠️ توجد مهمة قيد التشغيل. استخدم `/stop`.")
+        bot.reply_to(message, "⚠️ توجد مهمة قيد التشغيل. استخدم /stop أولاً.")
         return
     if not ACCOUNTS:
         bot.reply_to(message, "❌ لا توجد حسابات.")
         return
-    bot.reply_to(message, f"🚀 بدء الإرسال للهدف `{target}`...")
+    bot.reply_to(message, f"🚀 بدء الإرسال للهدف {target}...")
     t = threading.Thread(target=run_spam_task, args=(target, chat_id), daemon=True)
     running_tasks[chat_id] = t
     t.start()
+
+@bot.message_handler(commands=['stop'])
+def handle_stop(message):
+    if message.chat.type != "private":
+        return
+    user_id = message.from_user.id
+    if not is_user_allowed(user_id):
+        bot.reply_to(message, "❌ غير مصرح لك.")
+        return
+    
+    chat_id = message.chat.id
+    if chat_id not in running_tasks:
+        bot.reply_to(message, "ℹ️ لا توجد مهمة قيد التشغيل.")
+        return
+    stop_flags[chat_id] = True
+    bot.reply_to(message, "⏳ جاري إيقاف المهمة... سيتم إرسال التقرير عند الانتهاء.")
 
 @bot.message_handler(commands=['status'])
 def handle_status(message):
@@ -360,12 +399,15 @@ def handle_status(message):
         return
     chat_id = message.chat.id
     if chat_id in running_tasks:
-        text = "🟢 المهمة قيد التشغيل"
+        info = running_tasks_info.get(chat_id, {})
+        target = info.get("target", "???")
+        elapsed = int(time.time() - info.get("start_time", time.time()))
+        text = f"🟢 المهمة قيد التشغيل\n🎯 الهدف: {target}\n⏱️ المدة: {elapsed} ثانية"
     else:
         text = "🔴 المهمة متوقفة"
     if chat_id in task_stats:
         s = task_stats[chat_id]
-        text += f"\n\n📊 آخر مهمة:\n🎯 {s.get('target')}\n📤 أرسل: {s.get('total_sent', 0)}"
+        text += f"\n\n📊 آخر مهمة:\n🎯 الهدف: {s.get('target')}\n📤 أرسل: {s.get('total_sent', 0)} طلب\n✅ نجاح: {s.get('success_accounts', 0)} حساب\n❌ فشل: {s.get('failed_accounts', 0)} حساب"
     bot.reply_to(message, text)
 
 @bot.message_handler(commands=['myinfo'])
@@ -375,15 +417,15 @@ def handle_myinfo(message):
     user_id = message.from_user.id
     allowed = is_user_allowed(user_id)
     expiry = get_user_expiry(user_id)
-    text = f"👤 *معلوماتك*\n🆔 `{user_id}`\n✅ الحالة: {'مفعل' if allowed else 'غير مفعل'}"
+    text = f"👤 معلوماتك\n🆔 {user_id}\n✅ الحالة: {'مفعل' if allowed else 'غير مفعل'}"
     if is_developer(user_id):
         text += "\n👑 مطور - صلاحية دائمة"
     elif expiry:
         remaining = expiry - datetime.now()
         text += f"\n⏳ تنتهي: {expiry.strftime('%Y-%m-%d %H:%M')}\n📅 متبقي: {remaining.days} يوم"
     else:
-        text += "\n❌ غير مشترك - تواصل مع المطورين"
-    bot.reply_to(message, text, parse_mode="Markdown")
+        text += "\n❌ غير مشترك - تواصل مع المطور @LORD1_A"
+    bot.reply_to(message, text)
 
 # ====================== أوامر المطورين ======================
 @bot.message_handler(commands=['accounts'])
@@ -393,7 +435,7 @@ def handle_accounts(message):
     if not is_developer(message.from_user.id):
         bot.reply_to(message, "❌ هذا الأمر للمطورين فقط.")
         return
-    bot.reply_to(message, f"📋 عدد الحسابات: *{len(ACCOUNTS)}*", parse_mode="Markdown")
+    bot.reply_to(message, f"📋 عدد الحسابات: {len(ACCOUNTS)}")
 
 @bot.message_handler(commands=['adduser'])
 def handle_adduser(message):
@@ -404,7 +446,7 @@ def handle_adduser(message):
         return
     args = message.text.split()
     if len(args) != 3:
-        bot.reply_to(message, "⚠️ `/adduser {user_id} {أيام}`", parse_mode="Markdown")
+        bot.reply_to(message, "⚠️ /adduser (user_id) (أيام)")
         return
     try:
         user_id = int(args[1])
@@ -414,7 +456,7 @@ def handle_adduser(message):
         bot.reply_to(message, "❌ أدخل معرف (رقم) وأيام (رقم موجب).")
         return
     add_user(user_id, days)
-    bot.reply_to(message, f"✅ تم إضافة المستخدم `{user_id}` لمدة {days} يوم.", parse_mode="Markdown")
+    bot.reply_to(message, f"✅ تم إضافة المستخدم {user_id} لمدة {days} يوم.")
 
 @bot.message_handler(commands=['removeuser'])
 def handle_removeuser(message):
@@ -425,7 +467,7 @@ def handle_removeuser(message):
         return
     args = message.text.split()
     if len(args) != 2:
-        bot.reply_to(message, "⚠️ `/removeuser {user_id}`", parse_mode="Markdown")
+        bot.reply_to(message, "⚠️ /removeuser (user_id)")
         return
     try:
         user_id = int(args[1])
@@ -433,9 +475,9 @@ def handle_removeuser(message):
         bot.reply_to(message, "❌ المعرف يجب أن يكون رقماً.")
         return
     if remove_user(user_id):
-        bot.reply_to(message, f"✅ تم حذف المستخدم `{user_id}`.", parse_mode="Markdown")
+        bot.reply_to(message, f"✅ تم حذف المستخدم {user_id}.")
     else:
-        bot.reply_to(message, f"❌ المستخدم `{user_id}` غير موجود.", parse_mode="Markdown")
+        bot.reply_to(message, f"❌ المستخدم {user_id} غير موجود.")
 
 @bot.message_handler(commands=['users'])
 def handle_users(message):
@@ -447,28 +489,47 @@ def handle_users(message):
     if not USERS:
         bot.reply_to(message, "📭 لا يوجد مستخدمين.")
         return
-    text = "📋 *قائمة المستخدمين*\n━━━━━━━━━━━━━━━━━━━━━\n"
+    text = "📋 قائمة المستخدمين المصرح لهم\n━━━━━━━━━━━━━━━━━━━━━\n"
     for uid, info in USERS.items():
         expiry = datetime.fromtimestamp(info["expiry"])
         remaining = expiry - datetime.now()
         days = remaining.days
         status = "✅ مفعل" if days > 0 else "❌ منتهي"
-        text += f"• `{uid}` - {status} (متبقي {days} يوم)\n"
-    bot.reply_to(message, text, parse_mode="Markdown")
+        text += f"• {uid} - {status} (متبقي {days} يوم)\n"
+    bot.reply_to(message, text)
 
-@bot.message_handler(commands=['stop'])
-def handle_stop(message):
+@bot.message_handler(commands=['running'])
+def handle_running(message):
     if message.chat.type != "private":
         return
     if not is_developer(message.from_user.id):
         bot.reply_to(message, "❌ هذا الأمر للمطورين فقط.")
         return
-    chat_id = message.chat.id
-    if chat_id not in running_tasks:
-        bot.reply_to(message, "ℹ️ لا توجد مهام.")
+    if not running_tasks:
+        bot.reply_to(message, "ℹ️ لا توجد مهام نشطة حالياً.")
         return
-    stop_flags[chat_id] = True
-    bot.reply_to(message, "⏳ جاري الإيقاف...")
+    text = "🔄 المهام النشطة:\n━━━━━━━━━━━━━━━━━━━━━\n"
+    for chat_id, info in running_tasks_info.items():
+        target = info.get("target", "???")
+        start = info.get("start_time", 0)
+        elapsed = int(time.time() - start)
+        text += f"• المحادثة: {chat_id}\n  🎯 الهدف: {target}\n  ⏱️ المدة: {elapsed} ثانية\n\n"
+    bot.reply_to(message, text)
+
+@bot.message_handler(commands=['stopall'])
+def handle_stopall(message):
+    if message.chat.type != "private":
+        return
+    if not is_developer(message.from_user.id):
+        bot.reply_to(message, "❌ هذا الأمر للمطورين فقط.")
+        return
+    if not running_tasks:
+        bot.reply_to(message, "ℹ️ لا توجد مهام نشطة.")
+        return
+    count = len(running_tasks)
+    for chat_id in list(running_tasks.keys()):
+        stop_flags[chat_id] = True
+    bot.reply_to(message, f"⏳ جاري إيقاف جميع المهام ({count} مهمة)... سيتم إرسال التقارير عند الانتهاء.")
 
 # ====================== معالج الرسائل غير المعروفة ======================
 @bot.message_handler(func=lambda message: True)
@@ -486,11 +547,16 @@ if __name__ == "__main__":
     
     try:
         for dev in DEVELOPER_IDS:
-            bot.send_message(dev, "🤖 تم تشغيل البوت بنجاح ✅")
+            bot.send_message(dev, "🤖 تم تشغيل البوت المتطور بنجاح ✅\nيعمل في الخاص فقط.")
     except:
         pass
     
-    try:
-        bot.infinity_polling()
-    except Exception as e:
-        logger.error(f"خطأ في polling: {e}")
+    # ✅ استخدام polling مع إعادة محاولة تلقائية وتجنب Infinity polling الذي قد يتوقف
+    while True:
+        try:
+            logger.info("🔄 بدء Polling...")
+            bot.polling(non_stop=True, timeout=60, long_polling_timeout=60)
+        except Exception as e:
+            logger.error(f"⚠️ خطأ في polling: {e}")
+            logger.info("⏳ إعادة المحاولة بعد 5 ثوان...")
+            time.sleep(5)
